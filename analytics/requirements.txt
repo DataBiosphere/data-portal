@@ -86,7 +86,7 @@ proto-plus==1.25.0
 protobuf==5.29.3
 psutil==6.1.1
 ptyprocess==0.7.0
-pure_eval==0.2.3
+pure_eval==0.2.4
 pyasn1==0.6.1
 pyasn1_modules==0.4.1
 pycparser==2.22
