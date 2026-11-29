@@ -30,7 +30,7 @@ google-auth==2.37.0
 google-auth-httplib2==0.2.0
 google-auth-oauthlib==1.2.1
 googleapis-common-protos==1.66.0
-gspread==6.1.4
+gspread==6.2.1
 gspread-formatting==1.2.0
 h11==0.14.0
 httpcore==1.0.7
