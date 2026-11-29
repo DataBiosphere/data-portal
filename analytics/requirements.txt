@@ -39,7 +39,7 @@ httpx==0.28.1
 idna==3.10
 ipykernel==6.29.5
 ipython==8.31.0
-ipywidgets==8.1.5
+ipywidgets==8.1.9
 isoduration==20.11.0
 jedi==0.19.2
 Jinja2==3.1.5
