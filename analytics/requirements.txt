@@ -1,7 +1,7 @@
 -e "git+https://github.com/DataBiosphere/data-browser.git@main#egg=analytics&subdirectory=analytics/analytics_package"
 anyio==4.8.0
 appnope==0.1.4
-argon2-cffi==23.1.0
+argon2-cffi==25.1.0
 argon2-cffi-bindings==21.2.0
 arrow==1.3.0
 asttokens==3.0.0
