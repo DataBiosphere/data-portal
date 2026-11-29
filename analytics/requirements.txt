@@ -24,7 +24,7 @@ executing==2.2.0
 fastjsonschema==2.21.1
 fonttools==4.55.4
 fqdn==1.5.1
-google-api-core==2.24.0
+google-api-core==2.44.0
 google-api-python-client==2.159.0
 google-auth==2.37.0
 google-auth-httplib2==0.2.0
