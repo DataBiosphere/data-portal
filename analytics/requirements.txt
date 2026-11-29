@@ -70,7 +70,7 @@ nbformat==5.10.4
 nest-asyncio==1.6.0
 notebook==7.3.2
 notebook_shim==0.2.4
-numpy==2.2.2
+numpy==2.5.5
 oauthlib==3.2.2
 overrides==7.7.0
 packaging==24.2
