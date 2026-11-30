@@ -26,6 +26,43 @@ async function renderAndFlush(
   return rendered;
 }
 
+interface RowElement {
+  disconnect: jest.Mock;
+  element: HTMLElement;
+  observe: jest.Mock;
+  restore: () => void;
+}
+
+/**
+ * Sets the URL hash, stubs ResizeObserver, and adds the row's element with a mocked scrollIntoView.
+ * @param hash - URL hash, without the leading "#".
+ * @returns The element, the observer's mocks, and a function that undoes the setup.
+ */
+function setUpRowElement(hash: string): RowElement {
+  const originalResizeObserver = window.ResizeObserver;
+  const observe = jest.fn();
+  const disconnect = jest.fn();
+  window.ResizeObserver = jest.fn(() => ({
+    disconnect,
+    observe,
+    unobserve: jest.fn(),
+  })) as unknown as typeof ResizeObserver;
+  const element = document.createElement("div");
+  element.id = ROW_ID;
+  element.scrollIntoView = jest.fn();
+  document.body.appendChild(element);
+  window.history.replaceState(null, "", `/metadata/tier-1#${hash}`);
+  return {
+    disconnect,
+    element,
+    observe,
+    restore: (): void => {
+      element.remove();
+      window.ResizeObserver = originalResizeObserver;
+    },
+  };
+}
+
 describe("useExpandOnHash", () => {
   beforeEach(() => {
     window.history.replaceState(null, "", "/metadata/tier-1");
@@ -75,19 +112,7 @@ describe("useExpandOnHash", () => {
   });
 
   it("scrolls the expanded row into view when the hash matches its id", () => {
-    const originalResizeObserver = window.ResizeObserver;
-    const observe = jest.fn();
-    const disconnect = jest.fn();
-    window.ResizeObserver = jest.fn(() => ({
-      disconnect,
-      observe,
-      unobserve: jest.fn(),
-    })) as unknown as typeof ResizeObserver;
-    const element = document.createElement("div");
-    element.id = ROW_ID;
-    element.scrollIntoView = jest.fn();
-    document.body.appendChild(element);
-    window.history.replaceState(null, "", `/metadata/tier-1#${ROW_ID}`);
+    const { disconnect, element, observe, restore } = setUpRowElement(ROW_ID);
     const row = makeRow();
     jest.useFakeTimers();
     try {
@@ -99,23 +124,12 @@ describe("useExpandOnHash", () => {
       expect(disconnect).toHaveBeenCalled();
     } finally {
       jest.useRealTimers();
-      element.remove();
-      window.ResizeObserver = originalResizeObserver;
+      restore();
     }
   });
 
   it("does not scroll the expanded row when the hash differs", () => {
-    const originalResizeObserver = window.ResizeObserver;
-    window.ResizeObserver = jest.fn(() => ({
-      disconnect: jest.fn(),
-      observe: jest.fn(),
-      unobserve: jest.fn(),
-    })) as unknown as typeof ResizeObserver;
-    const element = document.createElement("div");
-    element.id = ROW_ID;
-    element.scrollIntoView = jest.fn();
-    document.body.appendChild(element);
-    window.history.replaceState(null, "", "/metadata/tier-1#other_field");
+    const { element, restore } = setUpRowElement("other_field");
     const row = makeRow();
     try {
       const { result } = renderHook(() => useExpandOnHash(row));
@@ -123,8 +137,7 @@ describe("useExpandOnHash", () => {
       expect(element.scrollIntoView).not.toHaveBeenCalled();
       expect(window.ResizeObserver).not.toHaveBeenCalled();
     } finally {
-      element.remove();
-      window.ResizeObserver = originalResizeObserver;
+      restore();
     }
   });
 });
