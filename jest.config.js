@@ -103,8 +103,8 @@ const customJestConfig = {
   // Each floor is the measured coverage, rounded down, minus 1.
   coverageThreshold: {
     global: {
-      branches: 1,
-      lines: 3,
+      branches: 19,
+      lines: 7,
     },
   },
   // SWC rewrites `@/` in imports from tsconfig `paths`, but not the module

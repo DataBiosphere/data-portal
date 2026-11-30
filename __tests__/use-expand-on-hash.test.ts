@@ -103,4 +103,28 @@ describe("useExpandOnHash", () => {
       window.ResizeObserver = originalResizeObserver;
     }
   });
+
+  it("does not scroll the expanded row when the hash differs", () => {
+    const originalResizeObserver = window.ResizeObserver;
+    window.ResizeObserver = jest.fn(() => ({
+      disconnect: jest.fn(),
+      observe: jest.fn(),
+      unobserve: jest.fn(),
+    })) as unknown as typeof ResizeObserver;
+    const element = document.createElement("div");
+    element.id = ROW_ID;
+    element.scrollIntoView = jest.fn();
+    document.body.appendChild(element);
+    window.history.replaceState(null, "", "/metadata/tier-1#other_field");
+    const row = makeRow();
+    try {
+      const { result } = renderHook(() => useExpandOnHash(row));
+      result.current.onExpanded();
+      expect(element.scrollIntoView).not.toHaveBeenCalled();
+      expect(window.ResizeObserver).not.toHaveBeenCalled();
+    } finally {
+      element.remove();
+      window.ResizeObserver = originalResizeObserver;
+    }
+  });
 });
