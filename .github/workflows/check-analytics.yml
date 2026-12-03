@@ -1,0 +1,27 @@
+name: Check analytics requirements
+on:
+  pull_request:
+    paths:
+      - "analytics/**"
+      - ".github/workflows/check-analytics.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  install-and-import:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: analytics
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      # The script can't run here (it needs a Google login and GA4
+      # credentials), so importing it is as far as CI can check.
+      - name: Import generate_static_site
+        run: python -c "import generate_static_site"
