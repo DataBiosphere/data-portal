@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.17.2](https://github.com/DataBiosphere/data-portal/compare/v2.17.1...v2.17.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* override `minimatch` 10 to 11.0.1 or later for GHSA-g3hv-75wg-m249 ([#3330](https://github.com/DataBiosphere/data-portal/issues/3330)) ([f1262f1](https://github.com/DataBiosphere/data-portal/commit/f1262f19c7cd73d7185203acd0d55ff46f8f5c33))
+
+
+### Chores
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#3475](https://github.com/DataBiosphere/data-portal/issues/3475)) ([598a48a](https://github.com/DataBiosphere/data-portal/commit/598a48ae05372ca0ad4078511abcbf7573c97c6e))
+* override `minimatch` 10 to 11.0.1 or later for GHSA-g3hv-75wg-m249 ([#3330](https://github.com/DataBiosphere/data-portal/issues/3330)) ([#3472](https://github.com/DataBiosphere/data-portal/issues/3472)) ([f1262f1](https://github.com/DataBiosphere/data-portal/commit/f1262f19c7cd73d7185203acd0d55ff46f8f5c33))
+
+
+### Build System
+
+* re-lock the analytics requirements from `requirements.in` and check the install in CI ([#3478](https://github.com/DataBiosphere/data-portal/issues/3478)) ([f8c0c18](https://github.com/DataBiosphere/data-portal/commit/f8c0c1885db736325ecf9a1ce2e088970e5589f1))
+
+
+### Continuous Integration
+
+* stop setting a default assignee on Dependabot pull requests ([#3461](https://github.com/DataBiosphere/data-portal/issues/3461)) ([2093d01](https://github.com/DataBiosphere/data-portal/commit/2093d015bd1af2e2637ef1ff6616d2511b90a51c))
+* stop setting a default assignee on Dependabot pull requests ([#3462](https://github.com/DataBiosphere/data-portal/issues/3462)) ([2093d01](https://github.com/DataBiosphere/data-portal/commit/2093d015bd1af2e2637ef1ff6616d2511b90a51c))
+
 ## [2.17.1](https://github.com/DataBiosphere/data-portal/compare/v2.17.0...v2.17.1) (2026-11-30)
 
 
