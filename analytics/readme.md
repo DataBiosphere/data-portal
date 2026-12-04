@@ -12,6 +12,7 @@
 - `requirements.in` lists the direct dependencies; `requirements.txt` is generated from it, so don't edit it by hand
 - To use a new version of the `analytics` package, change its `analytics-X.Y.Z` tag in `requirements.in`
 - Regenerate `requirements.txt` with [uv](https://docs.astral.sh/uv/): `uv pip compile requirements.in --python-version 3.12 -o requirements.txt`
+- That command keeps the existing pins; add `--upgrade` to move every pin to its latest release, for example to pick up security fixes
 
 ## Generating the Static Analytics Site
 - Ensure GA4 credentials are at `../.credentials/hca_ga4_credentials.json`
