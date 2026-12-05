@@ -36,7 +36,7 @@
     "@tanstack/react-virtual": "^3",
     "copy-to-clipboard": "^3",
     "gray-matter": "^4",
-    "ky": "^1.10.0",
+    "ky": "^2.2.0",
     "next": "^16.4.6",
     "next-mdx-remote": "^6",
     "react": "^19.2.3",
