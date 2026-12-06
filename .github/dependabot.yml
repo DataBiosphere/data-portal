@@ -7,7 +7,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees: ["NoopDog"]
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -16,7 +15,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees: ["NoopDog"]
 
   - package-ecosystem: "uv"
     directory: "/"
@@ -26,7 +24,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees: ["NoopDog"]
 
   - package-ecosystem: "pip"
     directory: "/analytics"
@@ -35,4 +32,3 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees: ["NoopDog"]

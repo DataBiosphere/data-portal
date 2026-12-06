@@ -1,5 +1,5 @@
 ## Installing the environment
-- Use Python 3.12.4
+- Use Python 3.12
 - Run `python -m venv ./venv` to create a new environment under `./venv`
 - Run `source ./venv/bin/activate` to activate the environment
 - Run `pip install -r ./requirements.txt` to install requirements
@@ -8,11 +8,11 @@
 - To deactivate the environment, run `deactivate`
 - To activate the environment again, run `source ./venv/bin/activate`
 
-## Generating Google Sheets Reports
-- Update `constants.py` to reflect the date ranges and file name you would like for the report
-- Open `./generate_sheets_report.ipynb` using your favorite IDE or by running `jupyter notebook` and selecting it from the browser window that appears
-- Run all cells in the Jupyter notebook by pressing the button with two arrows at the top. You will be prompted to log in to your Google Account, which must have access to the relevant analytics property
-- Check your Google Drive to ensure that the desired spreadsheet is present
+## Updating requirements
+- `requirements.in` lists the direct dependencies; `requirements.txt` is generated from it, so don't edit it by hand
+- To use a new version of the `analytics` package, change its `analytics-X.Y.Z` tag in `requirements.in`
+- Regenerate `requirements.txt` with [uv](https://docs.astral.sh/uv/): `uv pip compile requirements.in --python-version 3.12 -o requirements.txt`
+- That command keeps the existing pins; add `--upgrade` to move every pin to its latest release, for example to pick up security fixes
 
 ## Generating the Static Analytics Site
 - Ensure GA4 credentials are at `../.credentials/hca_ga4_credentials.json`
