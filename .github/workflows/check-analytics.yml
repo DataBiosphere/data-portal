@@ -1,0 +1,39 @@
+name: Check analytics requirements
+on:
+  pull_request:
+    paths:
+      - "analytics/**"
+      - ".github/workflows/check-analytics.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  install-and-import:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: analytics
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          # Off, as in run-checks.yml: a shared CI cache can let one run
+          # tamper with a later one.
+          enable-cache: false
+          version: "0.13.7"
+      # uv keeps the existing pins as preferences, so this fails only when
+      # requirements.in changed without regenerating requirements.txt.
+      - name: Check requirements.txt matches requirements.in
+        run: |
+          uv pip compile requirements.in --python-version 3.12 -o requirements.txt
+          git diff --exit-code requirements.txt
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      # The script can't run here (it needs a Google login and GA4
+      # credentials), so importing it is as far as CI can check.
+      - name: Import generate_static_site
+        run: python -c "import generate_static_site"
