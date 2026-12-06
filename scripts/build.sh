@@ -9,6 +9,6 @@ PUBLISHED_ATLASES_SNAPSHOT=$(mktemp "${TMP_DIR%/}/published-atlases.XXXXXX")
 export PUBLISHED_ATLASES_SNAPSHOT
 trap 'rm -f "$PUBLISHED_ATLASES_SNAPSHOT"' EXIT
 
-npx --no-install esrun ./scripts/snapshot-published-atlases.ts
+npx --no-install tsx ./scripts/snapshot-published-atlases.ts
 ./scripts/build-tier-1-metadata-xlsx.sh
 npx --no-install next build --webpack "$@"

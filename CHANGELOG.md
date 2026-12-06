@@ -1,5 +1,38 @@
 # Changelog
 
+## [2.17.1](https://github.com/DataBiosphere/data-portal/compare/v2.17.0...v2.17.1) (2026-11-30)
+
+
+### Chores
+
+* **deps-dev:** bump eslint-config-next from 16.4.5 to 16.4.6 ([#3348](https://github.com/DataBiosphere/data-portal/issues/3348)) ([b052d92](https://github.com/DataBiosphere/data-portal/commit/b052d9283d6e99778793734c2b6ec9e5796b121e))
+* **deps:** bump @mui/material-nextjs from 9.1.1 to 9.5.0 ([#3355](https://github.com/DataBiosphere/data-portal/issues/3355)) ([b3dd3bd](https://github.com/DataBiosphere/data-portal/commit/b3dd3bd2def3bd3ac9f6e81e6f27587e71f8f620))
+* **deps:** bump @next/mdx from 16.4.5 to 16.4.6 ([#3368](https://github.com/DataBiosphere/data-portal/issues/3368)) ([6f1b7bc](https://github.com/DataBiosphere/data-portal/commit/6f1b7bcd3d357f83fdcb7304f78825d8511d2220))
+* **deps:** bump @tanstack/react-query from 5.105.3 to 5.108.3 ([#3382](https://github.com/DataBiosphere/data-portal/issues/3382)) ([6457da5](https://github.com/DataBiosphere/data-portal/commit/6457da5b19274ecf1d17f44a9ffdee0dd10bc699))
+* **deps:** bump @tanstack/react-virtual from 3.14.2 to 3.14.28 ([#3378](https://github.com/DataBiosphere/data-portal/issues/3378)) ([6801ce2](https://github.com/DataBiosphere/data-portal/commit/6801ce2c23836ee419381f376fd4f6452317f785))
+* **deps:** bump next from 16.4.5 to 16.4.6 ([#3362](https://github.com/DataBiosphere/data-portal/issues/3362)) ([b52936c](https://github.com/DataBiosphere/data-portal/commit/b52936c6b9bb7a7e30d3ccb5f2f94ac737b13501))
+* **deps:** bump react-dom and @types/react-dom ([#3367](https://github.com/DataBiosphere/data-portal/issues/3367)) ([5e0ee03](https://github.com/DataBiosphere/data-portal/commit/5e0ee03bad7bb9bb5a36a5f8313eaf3628aed550))
+* upgrade findable-ui to v63 and move buttons to its new `outlined` `secondary` Button ([#3314](https://github.com/DataBiosphere/data-portal/issues/3314)) ([#3317](https://github.com/DataBiosphere/data-portal/issues/3317)) ([9d2caec](https://github.com/DataBiosphere/data-portal/commit/9d2caecaab9e63539650762ee076b6c2f8cad81d))
+
+
+### Performance Improvements
+
+* regenerate the analytics site to pick up non-blocking chart.js and font loading ([#3307](https://github.com/DataBiosphere/data-portal/issues/3307)) ([b696f3b](https://github.com/DataBiosphere/data-portal/commit/b696f3b1440b308efa6f504099f34b5593317783))
+* regenerate the analytics site to pick up non-blocking Chart.js and font loading ([#3307](https://github.com/DataBiosphere/data-portal/issues/3307)) ([#3310](https://github.com/DataBiosphere/data-portal/issues/3310)) ([b696f3b](https://github.com/DataBiosphere/data-portal/commit/b696f3b1440b308efa6f504099f34b5593317783))
+
+
+### Tests
+
+* add Jest unit test capability, modelled on hca-atlas-tracker ([#3190](https://github.com/DataBiosphere/data-portal/issues/3190)) ([#3320](https://github.com/DataBiosphere/data-portal/issues/3320)) ([677e9f2](https://github.com/DataBiosphere/data-portal/commit/677e9f27f1dec502dd1359d8297c30b228565ce3))
+* cover the `next`, `@mui/material-nextjs` and `react-dom` uses Dependabot bumps touch ([#3459](https://github.com/DataBiosphere/data-portal/issues/3459)) ([2862f4d](https://github.com/DataBiosphere/data-portal/commit/2862f4db65bb1a7c27e4dce73044b788f6d2ef06))
+
+
+### Continuous Integration
+
+* cover every ecosystem in Dependabot version updates, monthly with a cooldown ([#3338](https://github.com/DataBiosphere/data-portal/issues/3338)) ([233f2cc](https://github.com/DataBiosphere/data-portal/commit/233f2cc1f101b1ce0de9fac4b94554a82544ba18))
+* measure Jest coverage with floors and gate changed lines with diff-cover ([#3327](https://github.com/DataBiosphere/data-portal/issues/3327)) ([#3328](https://github.com/DataBiosphere/data-portal/issues/3328)) ([4baec64](https://github.com/DataBiosphere/data-portal/commit/4baec64798b31e2e6df1963f9bb7b71833f026ac))
+* run Jest on every PR and align `run-checks.yml` with the tracker ([#3191](https://github.com/DataBiosphere/data-portal/issues/3191)) ([#3326](https://github.com/DataBiosphere/data-portal/issues/3326)) ([8e091fe](https://github.com/DataBiosphere/data-portal/commit/8e091febddba31ae47bf536d2b9e01936a9e0858)), closes [#3173](https://github.com/DataBiosphere/data-portal/issues/3173)
+
 ## [2.17.0](https://github.com/DataBiosphere/data-portal/compare/v2.16.0...v2.17.0) (2026-11-04)
 
 
