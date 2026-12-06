@@ -13,8 +13,8 @@
     "format": "prettier --write .",
     "postbuild": "next-sitemap --config next-sitemap.config.mjs",
     "prepare": "husky",
-    "complete-biccn-publications": "esrun ./scripts/complete-biccn-publications.ts",
-    "get-cellxgene-projects": "esrun ./scripts/get-cellxgene-projects.ts",
+    "complete-biccn-publications": "tsx ./scripts/complete-biccn-publications.ts",
+    "get-cellxgene-projects": "tsx ./scripts/get-cellxgene-projects.ts",
     "test": "jest",
     "test:coverage": "npm test -- --coverage",
     "test:diff-coverage": "uv run --locked --isolated diff-cover coverage/cobertura-coverage.xml --compare-branch origin/${BASE:-main} --fail-under 80"
@@ -58,7 +58,6 @@
   "devDependencies": {
     "@commitlint/cli": "^20.2.0",
     "@commitlint/config-conventional": "^20.2.0",
-    "@digitak/esrun": "^3.2.26",
     "@eslint-community/eslint-plugin-eslint-comments": "^4.7.1",
     "@eslint/eslintrc": "^3",
     "@eslint/js": "^9",
@@ -91,6 +90,7 @@
     "next-sitemap": "^4.2.3",
     "prettier": "^3.7.4",
     "prettier-plugin-organize-imports": "^4.3.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "write-excel-file": "^4.1.1"
   },
