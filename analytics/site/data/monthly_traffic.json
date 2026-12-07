@@ -1,5 +1,35 @@
 [
   {
+    "month": "2026-11",
+    "users": 4654,
+    "pageviews": 12932
+  },
+  {
+    "month": "2026-10",
+    "users": 5145,
+    "pageviews": 13187
+  },
+  {
+    "month": "2026-09",
+    "users": 4910,
+    "pageviews": 12953
+  },
+  {
+    "month": "2026-08",
+    "users": 3858,
+    "pageviews": 11278
+  },
+  {
+    "month": "2026-07",
+    "users": 4267,
+    "pageviews": 13280
+  },
+  {
+    "month": "2026-06",
+    "users": 6138,
+    "pageviews": 17300
+  },
+  {
     "month": "2026-05",
     "users": 4367,
     "pageviews": 14977

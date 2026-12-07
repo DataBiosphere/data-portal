@@ -1,504 +1,304 @@
 {
-  "total": 252,
+  "total": 144,
   "queries": [
     {
-      "query": "javascript:alert(5397)",
-      "count": 24
+      "query": "C3orf18",
+      "count": 9
     },
     {
-      "query": "<img src=\"random.gif\" onerror=alert(5397)>",
-      "count": 23
-    },
-    {
-      "query": "<script>alert(5397)</script>",
-      "count": 14
+      "query": "aging",
+      "count": 8
     },
     {
       "query": "Diabetes",
-      "count": 6
+      "count": 5
     },
     {
-      "query": "peripheral blood mononuclear cell",
-      "count": 6
+      "query": "dataset",
+      "count": 5
     },
     {
-      "query": "Human Cell Atlas",
+      "query": "inner ear",
+      "count": 5
+    },
+    {
+      "query": "datasets",
       "count": 4
     },
     {
-      "query": "trpc6",
+      "query": "Bone marrow",
       "count": 4
     },
     {
-      "query": "SNP",
+      "query": "bone marrow",
       "count": 4
     },
     {
-      "query": "healthy bone marrow",
+      "query": "h5ad",
       "count": 4
     },
     {
-      "query": "Asthma Lung",
-      "count": 3
-    },
-    {
-      "query": "ERP123138",
-      "count": 3
-    },
-    {
-      "query": "PBMC sc RNA seq",
-      "count": 3
-    },
-    {
-      "query": "brain",
-      "count": 3
-    },
-    {
-      "query": "heart",
-      "count": 3
-    },
-    {
-      "query": "Cabot\u2019s ring",
-      "count": 3
-    },
-    {
-      "query": "island",
-      "count": 3
-    },
-    {
-      "query": "oral leukoplakia",
-      "count": 3
-    },
-    {
-      "query": "pancreas",
-      "count": 3
-    },
-    {
-      "query": "ulcerative colitis",
-      "count": 3
-    },
-    {
-      "query": "HDC",
-      "count": 3
-    },
-    {
-      "query": "Lista de celulas del cuerpo humano",
-      "count": 3
-    },
-    {
-      "query": "cell lines",
-      "count": 3
-    },
-    {
-      "query": "single",
-      "count": 3
-    },
-    {
-      "query": "AHR",
-      "count": 2
-    },
-    {
-      "query": "GSE282122",
-      "count": 2
-    },
-    {
-      "query": "Ipf",
-      "count": 2
-    },
-    {
-      "query": "LIX1-AS1",
-      "count": 2
-    },
-    {
-      "query": "MantonBM",
-      "count": 2
-    },
-    {
-      "query": "PBMC healthy",
-      "count": 2
-    },
-    {
-      "query": "Recruited macrophages elicit atrial fibrillation",
-      "count": 2
-    },
-    {
-      "query": "TRPC6",
-      "count": 2
-    },
-    {
-      "query": "bevacizumab",
-      "count": 2
-    },
-    {
-      "query": "bladder epithial cell",
-      "count": 2
-    },
-    {
-      "query": "Alzheime",
-      "count": 2
-    },
-    {
-      "query": "HIV infection ",
-      "count": 2
-    },
-    {
-      "query": "HULEC",
-      "count": 2
-    },
-    {
-      "query": "KIF13B",
-      "count": 2
-    },
-    {
-      "query": "Lista de todas las celulas",
-      "count": 2
-    },
-    {
-      "query": "MCU",
-      "count": 2
-    },
-    {
-      "query": "marker gene",
-      "count": 2
-    },
-    {
-      "query": "placenta",
-      "count": 2
-    },
-    {
-      "query": "substantia nigra",
-      "count": 2
-    },
-    {
-      "query": "\uc801\ud608\uad6c",
-      "count": 1
-    },
-    {
-      "query": "0777b9ef-91f3-468b-9dea-db477437aa1a",
-      "count": 1
-    },
-    {
-      "query": "2245bca0-6563-4e88-ab26-f2b8f60383a7",
-      "count": 1
-    },
-    {
-      "query": "2d559a6e-7cd9-432f-9f6e-0e4df03b0888",
-      "count": 1
-    },
-    {
-      "query": "A549",
-      "count": 1
-    },
-    {
-      "query": "ADH4",
-      "count": 1
-    },
-    {
-      "query": "ARDS",
-      "count": 1
-    },
-    {
-      "query": "Aldinger 2021 developmental cerebellum atlas",
-      "count": 1
-    },
-    {
-      "query": "BONE MARROW",
-      "count": 1
-    },
-    {
-      "query": "C\u00e9lulas",
-      "count": 1
-    },
-    {
-      "query": "C6orf127",
-      "count": 1
-    },
-    {
-      "query": "CLPSL1",
-      "count": 1
-    },
-    {
-      "query": "Cabot",
-      "count": 1
-    },
-    {
-      "query": "Celulas",
-      "count": 1
-    },
-    {
-      "query": "DSG1",
-      "count": 1
-    },
-    {
-      "query": "E-GEOD-130148",
-      "count": 1
-    },
-    {
-      "query": "EPHX2\u200c",
-      "count": 1
-    },
-    {
-      "query": "Gastrointestinal immune cell atlas",
-      "count": 1
+      "query": "mbp",
+      "count": 4
     },
     {
       "query": "Granzyme K",
-      "count": 1
+      "count": 3
     },
     {
-      "query": "HSC70",
-      "count": 1
+      "query": "GUSB",
+      "count": 3
     },
     {
-      "query": "HSF1",
-      "count": 1
+      "query": "ZDHHC5",
+      "count": 3
     },
     {
-      "query": "HSPA8",
-      "count": 1
+      "query": "breast cancer",
+      "count": 3
     },
     {
-      "query": "Healthy airways metadata",
-      "count": 1
+      "query": "type 1 muscle fibers",
+      "count": 3
     },
     {
-      "query": "Heart ",
-      "count": 1
+      "query": "GSTM5",
+      "count": 3
     },
     {
-      "query": "Hemu kalani",
-      "count": 1
+      "query": "Single-cell bone marrow",
+      "count": 3
     },
     {
-      "query": "IBD",
-      "count": 1
+      "query": "mdm1",
+      "count": 3
     },
     {
-      "query": "IBS",
-      "count": 1
+      "query": "LIVERCD3E",
+      "count": 2
     },
     {
-      "query": "IL-18",
-      "count": 1
+      "query": "Lymph",
+      "count": 2
     },
     {
-      "query": "ITGB4",
-      "count": 1
+      "query": "sc-ATACseq of bone marrow",
+      "count": 2
     },
     {
-      "query": "Kong",
-      "count": 1
+      "query": "sputum",
+      "count": 2
     },
     {
-      "query": "LOCATION OF THIS MEETING",
-      "count": 1
+      "query": "CHRM4",
+      "count": 2
     },
     {
-      "query": "Luad",
-      "count": 1
+      "query": "Hilpda",
+      "count": 2
     },
     {
-      "query": "Lung adeno",
-      "count": 1
+      "query": "PRJEB40376",
+      "count": 2
     },
     {
-      "query": "MMP1",
-      "count": 1
+      "query": "arthritis",
+      "count": 2
     },
     {
-      "query": "Number of cells in human body",
-      "count": 1
+      "query": "infant herat",
+      "count": 2
     },
     {
-      "query": "PBMC",
-      "count": 1
+      "query": "multiple sclerosis",
+      "count": 2
     },
     {
-      "query": "PLA2G2A",
-      "count": 1
+      "query": "pituitary",
+      "count": 2
     },
     {
-      "query": "PRJNA913603",
+      "query": "CD3E",
       "count": 1
     },
     {
-      "query": "Pancreas",
+      "query": "Ca ski",
       "count": 1
     },
     {
-      "query": "RGS13",
+      "query": "Caski",
       "count": 1
     },
     {
-      "query": "SLC25A15",
+      "query": "DLK",
       "count": 1
     },
     {
-      "query": "TCTA",
+      "query": "Decoding Human Megakaryocyte Development",
       "count": 1
     },
     {
-      "query": "TRPC1",
+      "query": "Drokhlyansky",
       "count": 1
     },
     {
-      "query": "Technology",
+      "query": "Emg1",
       "count": 1
     },
     {
-      "query": "Thyroid Cancer",
+      "query": "Endometrial epithelial cell",
       "count": 1
     },
     {
-      "query": "VEGF",
+      "query": "Esam",
       "count": 1
     },
     {
-      "query": "VEGF ",
+      "query": "GSE169285",
       "count": 1
     },
     {
-      "query": "Visceral adipose tissue",
+      "query": "HCA bone marrow tissue project",
       "count": 1
     },
     {
-      "query": "abnormal erythrocyte",
+      "query": "Huh7",
       "count": 1
     },
     {
-      "query": "acute lung injury",
+      "query": "Jeffrey SC, De Brabander J, Miyamoto J, Senter PD. Expanded Utility of the \u03b2-Glucuronide Linker: ADCs That Deliver Phenolic Cytotoxic Agents. ACS Med Chem Lett. 2010;1(6):277-280. Published 2010 Jun 14. doi:10.1021/ml100039h",
       "count": 1
     },
     {
-      "query": "alzh",
+      "query": "LGR5",
       "count": 1
     },
     {
-      "query": "alzhiemer",
+      "query": "MAP3K4",
       "count": 1
     },
     {
-      "query": "biliary",
+      "query": "MESOTHELIAL",
       "count": 1
     },
     {
-      "query": "brain single cell",
+      "query": "Nep1",
       "count": 1
     },
     {
-      "query": "brd4",
+      "query": "Pancreatic acinar",
       "count": 1
     },
     {
-      "query": "buckley",
+      "query": "Psg9",
       "count": 1
     },
     {
-      "query": "crohn",
+      "query": "SARS-CoV-2 infection of the oral cavity and saliva",
       "count": 1
     },
     {
-      "query": "cut&Tag",
+      "query": "Single-cell transcriptomics of the human retinal pigment epithelium and choroid in health and macular degeneration",
       "count": 1
     },
     {
-      "query": "cux1",
+      "query": "Skeletal system",
       "count": 1
     },
     {
-      "query": "dsg1",
+      "query": "TSHR",
       "count": 1
     },
     {
-      "query": "embryonic/fetal heart",
+      "query": "WWTR1",
       "count": 1
     },
     {
-      "query": "endometrium",
+      "query": "ZDHHC5 LGR5",
       "count": 1
     },
     {
-      "query": "erythroid",
+      "query": "a3f5651f-cd1a-4d26-8165-74964b79b4f2.h5ad",
       "count": 1
     },
     {
-      "query": "expression",
+      "query": "apelin",
       "count": 1
     },
     {
-      "query": "glucocorticoid",
+      "query": "apln",
       "count": 1
     },
     {
-      "query": "head and neck cancer",
+      "query": "bladder",
       "count": 1
     },
     {
-      "query": "helmet cell",
+      "query": "drohklansky",
       "count": 1
     },
     {
-      "query": "hmgb1",
+      "query": "eph2",
       "count": 1
     },
     {
-      "query": "how to cite",
+      "query": "epha2",
       "count": 1
     },
     {
-      "query": "islet",
+      "query": "generated matrices",
       "count": 1
     },
     {
-      "query": "kidney",
+      "query": "glutamine synthetase",
       "count": 1
     },
     {
-      "query": "linfocitos",
+      "query": "healthy neuroendocrine lung",
       "count": 1
     },
     {
-      "query": "lung cancer",
+      "query": "heart",
       "count": 1
     },
     {
-      "query": "metabolomics",
+      "query": "hepg2",
       "count": 1
     },
     {
-      "query": "nptxr",
+      "query": "her 2",
       "count": 1
     },
     {
-      "query": "osteosarcoma",
+      "query": "lawlor pbmc cite seq",
       "count": 1
     },
     {
-      "query": "periodontitis",
+      "query": "monocytes",
       "count": 1
     },
     {
-      "query": "single sell ",
+      "query": "nasal",
       "count": 1
     },
     {
-      "query": "the human cell atlas bone marrow single-cell intractive web portal",
+      "query": "prostate cancer",
       "count": 1
     },
     {
-      "query": "thyroid",
+      "query": "saliva",
       "count": 1
     },
     {
-      "query": "treg",
+      "query": "sc rna seq prostate cancer",
       "count": 1
     },
     {
-      "query": "tshz2",
+      "query": "txnip",
       "count": 1
     },
     {
-      "query": "tyr",
+      "query": "uap56",
       "count": 1
     }
   ]

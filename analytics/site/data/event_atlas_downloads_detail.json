@@ -2,71 +2,139 @@
   {
     "page_path": "/hca-bio-networks/lung/atlases/lung-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/dbb5ad81-1713-4aee-8257-396fbabe7c6e.h5ad",
-    "count": 33,
+    "click_url": "https://datasets.cellxgene.cziscience.com/5f863718-02a6-46cb-83e7-52be988b915b.h5ad",
+    "count": 19,
     "dataset_title": "The integrated Human Lung Cell Atlas (HLCA) v1.0",
     "file_label": "An integrated cell atlas of the human lung in health and disease (full)"
   },
   {
     "page_path": "/hca-bio-networks/lung/atlases/lung-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/4cb45d80-499a-48ae-a056-c71ac3552c94.h5ad",
-    "count": 25,
+    "click_url": "https://datasets.cellxgene.cziscience.com/688185ad-11c2-4172-a53a-f4f1f4076860.h5ad",
+    "count": 12,
     "dataset_title": "The integrated Human Lung Cell Atlas (HLCA) v1.0",
     "file_label": "An integrated cell atlas of the human lung in health and disease (core)"
   },
   {
+    "page_path": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-all-lineages-r1.h5ad",
+    "count": 10,
+    "dataset_title": "Human Gut Cell Atlas (HGCA) v1.0"
+  },
+  {
+    "page_path": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-epithelial-r1.h5ad",
+    "count": 9,
+    "dataset_title": "Human Gut Cell Atlas (HGCA) v1.0"
+  },
+  {
+    "page_path": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-myeloid-r1.h5ad",
+    "count": 8,
+    "dataset_title": "Human Gut Cell Atlas (HGCA) v1.0"
+  },
+  {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/756a5b42-fbf9-4076-a7de-8c4ba34dc629.h5ad",
-    "count": 20,
+    "click_url": "https://datasets.cellxgene.cziscience.com/937f8304-300e-46ff-a84c-28df40b59d2b.h5ad",
+    "count": 8,
     "dataset_title": "Human Brain Cell Atlas v1.0",
     "file_label": "All neurons"
   },
   {
-    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/6eb388aa-9aa4-41a6-8d87-55385a4faea2.h5ad",
-    "count": 15,
-    "dataset_title": "Single-cell atlas of the human retina v1.0",
-    "file_label": "snRNA-seq of human retina - all cells"
-  },
-  {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/c426f20f-e853-4370-8c5f-842e83c3c1e3.h5ad",
-    "count": 6,
+    "click_url": "https://datasets.cellxgene.cziscience.com/bef677f9-90fa-4cc4-a0f8-6892c6f646bb.h5ad",
+    "count": 7,
     "dataset_title": "Human Brain Cell Atlas v1.0",
     "file_label": "All non-neuronal cells"
   },
   {
-    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/9b1fabc2-beef-4e64-a443-80c29f391447.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/e5de1555-9551-4f2d-9084-84f1dd8b3fb6.h5ad",
     "count": 5,
-    "dataset_title": "Single-cell atlas of the human retina v1.0",
-    "file_label": "snRNA-seq of human retina - retinal ganglion cell subset - excluding midget cells"
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Supercluster: Oligodendrocyte"
+  },
+  {
+    "page_path": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/a0866f01-2a0e-4984-8a93-e5e829685e75.h5ad",
+    "count": 5,
+    "dataset_title": "An integrated transcriptomic cell atlas of human neural organoids v1.0",
+    "file_label": "HNOCA Extended: The Human Neural Organoid Atlas"
+  },
+  {
+    "page_path": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/127a3c9a-7bcb-4362-a73e-e60fd67f5bae.h5ad",
+    "count": 4,
+    "dataset_title": "An integrated transcriptomic cell atlas of human neural organoids v1.0",
+    "file_label": "The Human Neural Organoid Atlas"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/e36ae914-9603-48d6-bb9c-576fc956c1d9.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/69264ae8-ebac-49a4-8c2b-8180a3ff2ba8.h5ad",
     "count": 4,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Myelencephalon (medulla oblongata) (Mo) - precerebellar nuclei (PrCbN) - inferior olive - IO"
+    "file_label": "Supercluster: Microglia"
+  },
+  {
+    "page_path": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-lymphoid-r1.h5ad",
+    "count": 4,
+    "dataset_title": "Human Gut Cell Atlas (HGCA) v1.0"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/71a2191e-897c-4332-8620-07562a80f60f.h5ad",
-    "count": 2,
+    "click_url": "https://datasets.cellxgene.cziscience.com/b26c5844-47db-4622-8511-4694abf824e7.h5ad",
+    "count": 3,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Thalamus (THM) - medial nuclear complex of thalamus (MNC) - mediodorsal nucleus of thalamus - MD"
+    "file_label": "Dissection: Cerebral cortex (Cx) - Inferior frontal gyrus (IFG) - Ventrolateral prefrontal cortex - A44-A45"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/34e09ab7-5a3f-4865-abe7-114949fe354e.h5ad",
+    "count": 3,
+    "dataset_title": "Human Cortical Cell Atlas v1.0",
+    "file_label": "Dissection: Anterior cingulate cortex (ACC)"
   },
   {
     "page_path": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/c49c8589-0221-4955-b547-270f8d67d13f.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/a8d79867-3e4d-4026-b2b1-5d0ddd6cb58e.h5ad",
+    "count": 3,
+    "dataset_title": "Integrated human endoderm-derived organoids cell atlas (HEOCA) v1.0",
+    "file_label": "human intestine organoid cell atlas"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/b27d9223-0ce9-42de-8e5d-58b8d06d90b9.h5ad",
+    "count": 2,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Supercluster: Oligodendrocyte precursor"
+  },
+  {
+    "page_path": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/a489d69e-dd99-4663-9cfd-3d7e0e876103.h5ad",
+    "count": 2,
+    "dataset_title": "Integrated human endoderm-derived organoids cell atlas (HEOCA) v1.0",
+    "file_label": "human lung organoid cell atlas"
+  },
+  {
+    "page_path": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/40f7635e-7fcd-4ede-82e9-0d32753a6b82.h5ad",
     "count": 2,
     "dataset_title": "Integrated human endoderm-derived organoids cell atlas (HEOCA) v1.0",
     "file_label": "human endoderm organoid cell atlas"
@@ -74,79 +142,214 @@
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/e03b8c66-ef87-4f40-939d-5e5c1a2d1777.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/d8c637a7-1dba-40e1-90f2-ddfdbe03fd3b.h5ad",
     "count": 2,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Myelencephalon (medulla oblongata) (Mo) - sensory relay nuclei in medulla oblongata - MoSR"
+    "file_label": "Dissection: Cerebellum (CB) - Cerebellar Vermis - CBV"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/c6d922b1-e5fb-4907-875a-d0a30305dbb0.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/c7b341b9-1747-4c93-9788-d0c7ca627101.h5ad",
     "count": 2,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Microglia"
+    "file_label": "Dissection: Thalamus (THM) - intralaminar nuclear complex (ILN) - posterior group of intralaminar nuclei (PILN) - centromedian and parafasicular nuclei - CM and Pf"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/4d7c7db1-475f-4f35-98db-66bb39e7b091.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/8865ca95-6a4c-426a-8452-6a00de40cbfb.h5ad",
     "count": 2,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Upper rhombic lip"
+    "file_label": "Supercluster: Committed oligodendrocyte precursor"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/47560e16-9903-466f-bd3b-635f2717fcc2.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/662fd10e-d3a1-4098-a54d-2d4e1efa6d83.h5ad",
     "count": 2,
     "dataset_title": "Human Brain Cell Atlas v1.0",
     "file_label": "Dissection: Myelencephalon (medulla oblongata) (Mo) - afferent nuclei of cranial nerves in medulla oblongata - MoAN"
   },
   {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/5ba729bc-98c1-44b0-811b-b6a88c1e5286.h5ad",
+    "count": 2,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Midbrain (M) - Pretectal region - PTR"
+  },
+  {
+    "page_path": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-stroma-r1.h5ad",
+    "count": 2,
+    "dataset_title": "Human Gut Cell Atlas (HGCA) v1.0"
+  },
+  {
     "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/f3b819f5-cf47-4faf-a5fc-563098ea9d99.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/25f1558d-c1f8-49f8-addc-b778d8cbd4aa.h5ad",
     "count": 2,
+    "dataset_title": "Single-cell atlas of the human retina v1.0",
+    "file_label": "snRNA-seq of human retina - all cells"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/88218cdb-ed39-419c-92bb-f5dcdd7242b6.h5ad",
+    "count": 2,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - Lateral nuclear complex (LNC) - ventral anterior nucleus of thalamus - VA"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/8dfafe13-a9c8-4db2-8bbd-3fe6a67e9be4.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - Lateral nuclear complex of thalamus (LNC) - ventral group of lateral nucleus - VLN"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/cea5ca3d-f0bd-4762-aebb-90f13a5f8aa7.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - medial nuclear complex of thalamus (MNC) - mediodorsal nucleus of thalamus + reuniens nucleus (medioventral nucleus) of thalamus - MD + Re"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/99a7f50b-40a2-4ac6-8d74-3b1cefe5dcfe.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Basal nuclei (BN) - Putamen - Pu"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/9bbf6fa5-82de-41c1-9957-8790fb2d989d.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - posterior nuclear complex of thalamus (PoN) - lateral geniculate nucleus (LG)"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/c4a387c5-8006-4adc-9c47-ac8c05802e13.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Pons (Pn) - other nuclei in pontine tegmentum (XPnTg) - dorsal tegmental nucleus - DTg"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/ca7c4a40-e279-48ea-84f8-875253cfb63e.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Head of hippocampus (HiH) - Tail of Hippocampus (HiT) - Subicular cortex - Sub"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/cc594962-643a-4e37-9ad8-b074097326fe.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - lateral nuclear complex of thalamus (LNC) - Pulvinar of thalamus - Pul"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/e2907892-9847-4c3b-bc37-47ad31fe4add.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - intralaminar nuclear complex (ILN) - posterior group of intralaminar nuclei (PILN) - centromedian nucleus of thalamus - CM"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/dca951ca-371f-4beb-b002-6d1baf00ebc1.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - Subthalamic nucleus and nearby - STH"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/dcb9afe2-cbd4-41f1-a16f-175a172df9a9.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - Anterior nuclear complex - ANC"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/e4160cbf-d71f-4768-aa8b-1758564e3873.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Cerebral cortex (Cx) - Superior Temporal Gyrus - STG"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/e9f3c636-da96-47b4-be7c-d13cf62cc6f7.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Supercluster: Thalamic excitatory"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/ee181d38-35a9-42d9-9634-8f67e3fc79ca.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Thalamus (THM) - medial nuclear complex of thalamus (MNC) - mediodorsal nucleus of thalamus - MD"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/fc9069ab-76f7-425b-ad81-01e88f81e89a.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Hypothalamus (HTH) - mammillary region of HTH (HTHma) - mammillary nucleus - MN"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/8e5b2509-5b4c-4a9e-895e-b3749849ae1a.h5ad",
+    "count": 1,
+    "dataset_title": "Human Brain Cell Atlas v1.0",
+    "file_label": "Dissection: Cerebellum (CB) - Lateral hemisphere of cerebellum - CBL"
+  },
+  {
+    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/9847a0f8-18a0-411c-bff9-827a607e7fcf.h5ad",
+    "count": 1,
     "dataset_title": "Single-cell atlas of the human retina v1.0",
     "file_label": "scRNA-seq of human retina - all cells"
   },
   {
-    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/65764c99-c703-44ec-b857-5504b47b0789.h5ad",
-    "count": 2,
-    "dataset_title": "Single-cell atlas of the human retina v1.0",
-    "file_label": "snRNA-seq of human retina - retinal ganglion cell subset - refined clustering"
-  },
-  {
-    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/3e1d8682-5b40-418f-9c39-13533847166e.h5ad",
-    "count": 2,
-    "dataset_title": "Single-cell atlas of the human retina v1.0",
-    "file_label": "snRNA-seq of human retina - bipolar cell subset"
-  },
-  {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/c053bd03-4dd1-4045-a677-cc9b0a8c326a.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/87e73a20-47e3-476c-8955-13eced77d320.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Lower rhombic lip"
+    "file_label": "Dissection: Cerebral cortex (Cx) - Precentral gyrus (PrCG) - Primary motor cortex - M1C"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/a42c61e2-3619-4aa0-bd82-8aaca2c997d7.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/8294d981-9be7-4101-bf98-2ff4baef23e8.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Body of hippocampus (HiB) - Rostral CA1-2"
+    "file_label": "Dissection: Thalamus (THM) - posterior nuclear complex of thalamus (PoN) - medial geniculate nuclei (MG)"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/a7bde6b6-65f2-410e-843f-1776963a73f3.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/7d87c2e4-b8b1-44e0-974f-eb11761722ae.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
     "file_label": "Dissection: Midbrain (RN) - Red Nucleus - RN"
@@ -154,183 +357,15 @@
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/ac61f608-f203-4103-8db6-1d11d4c421b1.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/7ab76a40-1943-4d13-a444-2cf009b1e2ff.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Hippocampal CA1-3"
+    "file_label": "Dissection: Thalamus (THM) - lateral nuclear complex of thalamus (LNC) - lateral posterior nucleus of thalamus - LP"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/b02a2820-92c8-4062-8b57-6206ad5a5b9d.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Pons (Pn) - Pontine reticular formation (PnRF) - parabrachial nuclei - PB"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/b31d3e05-d887-426e-9e6c-95037ec88e47.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Head of hippocampus (HiH) - Uncal CA2-CA3"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/b7d7859d-f98c-49f9-9ebd-50b12280bf4a.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Mammillary body"
-  },
-  {
-    "page_path": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/e26c99e1-97d2-4636-b1d4-b1640a4c3248.h5ad",
-    "count": 1,
-    "dataset_title": "Integrated human endoderm-derived organoids cell atlas (HEOCA) v1.0",
-    "file_label": "human intestine organoid cell atlas"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/c8629c88-986b-48bb-9663-83325af5be5c.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Hypothalamus (HTH) - mammillary region of HTH (HTHma) - tuberal region of HTH - HTHtub"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/d126b375-c8a8-4cb9-bb56-1077c41d6c4f.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Spinal cord - SpC"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/d8b1ebf6-b2d2-4da9-ab9b-b57c283869ed.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: MGE interneuron"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/dc0fcd8d-d827-459e-893d-6d4cc92d3488.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Deep-layer intratelencephalic"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/f9a24eee-0149-418c-aaed-f57d4575c0b4.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Midbrain (M) - Periaqueductal gray and nearby nuclei - PAG"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/dfba29ea-d368-44c2-bb35-69d3e8f730ce.h5ad",
-    "count": 1,
-    "dataset_title": "Human Cortical Cell Atlas v1.0",
-    "file_label": "Human Multiple Cortical Areas SMART-seq"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/9f611317-1fda-4d7f-a898-d6e9e8eb0266.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Claustrum - Cla"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/9fddd586-fb1a-476c-b883-918cbea92d41.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Astrocyte"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/5398703a-a2c9-4e91-8877-68a3d18f9675.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Hippocampal dentate gyrus"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/9a886e03-dc5a-4b25-a515-4d705e850b0b.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Cerebellum (CB) - Cerebellar Vermis - CBV"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/265dbbea-c475-446a-a139-bcfa97af7f5f.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Upper-layer intratelencephalic"
-  },
-  {
-    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/21cd5c5d-a765-4c99-9d2d-0ef7eb108f22.h5ad",
-    "count": 1,
-    "dataset_title": "Single-cell atlas of the human retina v1.0",
-    "file_label": "snRNA-seq of human retina - retinal ganglion cell subset"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/092e1356-9f70-472c-9602-cf138d73004a.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Midbrain (M) - Substantia Nigra - SN"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/16f45317-3f4b-4aff-9188-18dc7dfcce4a.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Hypothalamus (HTH) - preoptic region of HTH - HTHpo (medial preoptic nucleus, MPN) - supraoptic region of HTH - HTHso (paraventricular nucleus, PV)"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/1ba132b2-3315-4b1f-ae3b-f00697de1179.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Committed oligodendrocyte precursor"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/2095f0dc-17d8-4892-b6ea-881346c94744.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Choroid plexus"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/21219bf7-8a8c-4bf6-b0f3-c45968b6d856.h5ad",
-    "count": 1,
-    "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Amygdaloid complex (AMY) - Corticomedial nuclear group (CMN) - anterior cortical nucleus - CoA"
-  },
-  {
-    "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/3e44aa82-b4b1-4bea-b9b6-ff4d673dd5a8.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/77ccb16a-def4-494d-91cd-6efdfaf0ffa5.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
     "file_label": "Dissection: Cerebral cortex (Cx) - Middle Temporal Gyrus - MTG"
@@ -338,65 +373,81 @@
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/93209fe2-fcfb-453d-87cc-c0c390239cff.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/769be3db-d7a6-4e45-be0f-2d62e5ba32c6.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Thalamus (THM) - Lateral nuclear complex (LNC) - ventral anterior nucleus of thalamus - VA"
+    "file_label": "Dissection: Thalamus (THM) - lateral nuclear complex of thalamus (LNC) - lateral posterior nucleus of thalamus + ventral posterior lateral nucleus - LP + VPL"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/523ecde0-b191-4d25-b6cb-4ff0b8caea14.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/6cd338f6-0d5d-4ff2-be16-4480fc94a37c.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Midbrain-derived inhibitory"
+    "file_label": "Dissection: Head of hippocampus (HiH) - Uncal CA2-CA3"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/619a6836-50c5-48bf-b84d-1d7ba6042692.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/3df231b4-4c8e-4d7b-b854-9c27223d0738.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Perirhinal cortex (area 35) (A35) - rostral subdivision of area 35 - A35r"
+    "file_label": "Supercluster: Vascular"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/61f32943-6911-4f68-a38f-b72a8f898c92.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/2de1ee2f-d82a-4bea-9288-bae4ea063138.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Bergmann glia"
+    "file_label": "Dissection: Midbrain (M) - Substantia Nigra - SN"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/691a3b9b-8733-45dd-8eee-9cdcf3dd7e9d.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/1b020af5-6352-43ce-9033-77e5387d7950.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Supercluster: Medium spiny neuron"
+    "file_label": "Dissection: Thalamus (THM) - lateral nuclear complex of thalamus (LNC) - ventral posterior lateral nucleus - VPL"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/6b539644-8d22-43a8-a3da-093202204967.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/17e6555e-4a78-4196-81a3-d2698c37109c.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Midbrain (M) - Periaqueductal gray and Dorsal raphe nucleus - PAG-DR"
+    "file_label": "Dissection: Cerebral cortex (Cx) - Middle frontal gyrus (MFG) - A46"
   },
   {
     "page_path": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/77858702-46f0-4b9d-b720-548bb05988f6.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/14a1aeeb-0b9f-48d1-b14d-a912f479e2fc.h5ad",
     "count": 1,
     "dataset_title": "Human Brain Cell Atlas v1.0",
-    "file_label": "Dissection: Body of hippocampus (HiB) - Rostral CA3"
+    "file_label": "Dissection: Basal nuclei (BN) - Globus pallidus (GP) - External segment of globus pallidus - GPe"
   },
   {
-    "page_path": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0",
+    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
     "entity_name": "(not set)",
-    "click_url": "https://datasets.cellxgene.cziscience.com/aea3d8eb-82a7-4479-b902-3cca4c9300ee.h5ad",
+    "click_url": "https://datasets.cellxgene.cziscience.com/6c9f72ef-bc79-4a98-a323-d26252cf5dab.h5ad",
     "count": 1,
-    "dataset_title": "An integrated transcriptomic cell atlas of human neural organoids v1.0",
-    "file_label": "HNOCA Extended: The Human Neural Organoid Atlas"
+    "dataset_title": "Single-cell atlas of the human retina v1.0",
+    "file_label": "snRNA-seq of human retina - bipolar cell subset"
+  },
+  {
+    "page_path": "/hca-bio-networks/eye/atlases/retina-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/6b6c4c49-8c20-48ca-a4af-e3d6ea6279d4.h5ad",
+    "count": 1,
+    "dataset_title": "Single-cell atlas of the human retina v1.0",
+    "file_label": "snRNA-seq of human retina - retinal ganglion cell subset - excluding midget cells"
+  },
+  {
+    "page_path": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0",
+    "entity_name": "(not set)",
+    "click_url": "https://datasets.cellxgene.cziscience.com/1a4e172f-2f6a-46d5-b16b-2a3815eb15eb.h5ad",
+    "count": 1,
+    "dataset_title": "Human Cortical Cell Atlas v1.0",
+    "file_label": "Dissection: Primary somatosensory cortex (S1)"
   }
 ]

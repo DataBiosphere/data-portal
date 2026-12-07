@@ -1,6 +1,6 @@
 # CHANGE THESE VALUES TO GENERATE NEW REPORTS
 # The date of the current month to report on (yyyy-mm)
-CURRENT_MONTH = "2026-05"
+CURRENT_MONTH = "2026-11"
 
 HCA_PORTAL_ID = "361323030"
 # Filter to include only the HCA Portal
