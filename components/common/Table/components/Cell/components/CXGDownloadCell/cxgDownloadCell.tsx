@@ -1,5 +1,5 @@
 import { DatasetAsset } from "@/types/network";
-import { DownloadIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DownloadIcon/downloadIcon";
+import { DownloadIcon } from "@databiosphere/findable-ui/lib/contracts/cc/icons/DownloadIcon/downloadIcon";
 import { ICON_BUTTON_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/iconButton";
 import { JSX, useState } from "react";
 import { CXGDownloadDialog } from "./components/CXGDownloadDialog/cxgDownloadDialog";

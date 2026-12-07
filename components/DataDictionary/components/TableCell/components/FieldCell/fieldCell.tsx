@@ -5,10 +5,11 @@ import { AnchorLink } from "@databiosphere/findable-ui/lib/components/common/Anc
 import { CodeCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/CodeCell/codeCell";
 import { MarkdownCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/MarkdownCell/markdownCell";
 import { RankedCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/RankedCell/rankedCell";
+import { StatusChip } from "@databiosphere/findable-ui/lib/contracts/cc/StatusChip/statusChip";
 import { PALETTE } from "@databiosphere/findable-ui/lib/styles/common/constants/palette";
 import { SVG_ICON_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/svgIcon";
 import { TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
-import { Chip, Tooltip, Typography } from "@mui/material";
+import { Tooltip, Typography } from "@mui/material";
 import { CellContext } from "@tanstack/react-table";
 import { JSX } from "react";
 import slugify from "slugify";
@@ -89,7 +90,7 @@ export const FieldCell = ({
               </>
             }
           >
-            <Chip
+            <StatusChip
               {...required.chip}
               label={
                 <>
@@ -103,7 +104,7 @@ export const FieldCell = ({
             />
           </Tooltip>
         ) : (
-          <Chip {...required.chip} />
+          <StatusChip {...required.chip} />
         )}
       </StyledStack>
       {/* RANGE */}

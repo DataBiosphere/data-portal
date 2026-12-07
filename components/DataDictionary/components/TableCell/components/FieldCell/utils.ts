@@ -6,8 +6,7 @@ import type {
 } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import { REQUIREMENT_LABEL } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import type { TitleProps } from "@databiosphere/findable-ui/lib/components/DataDictionary/components/Tooltip/components/Title/types";
-import { CHIP_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/chip";
-import type { ChipProps } from "@mui/material";
+import type { StatusChipProps } from "@databiosphere/findable-ui/lib/contracts/cc/StatusChip/types";
 import type { Row } from "@tanstack/react-table";
 import { REQUIREMENT_LABEL_COLOR } from "./constants";
 
@@ -32,20 +31,19 @@ export function buildRange(attribute: Attribute): string {
 }
 
 /**
- * Builds the requirement chip props and, for required fields that apply to only some bioNetworks, its tooltip.
+ * Builds the requirement status chip props and, for required fields that apply to only some bioNetworks, its tooltip.
  * Required chips are labelled "Required (All)" or "Required (N)", the number of bioNetworks.
  * @param row - Row.
  * @returns The chip props, and the tooltip title and description when the chip has a tooltip.
  */
 export function buildRequired(row: Row<Attribute>): {
-  chip: ChipProps;
+  chip: StatusChipProps;
   tooltip?: TitleProps;
 } {
   const level = row.getValue<RequirementLabel>(COLUMN_IDENTIFIERS.REQUIRED);
-  const chip: ChipProps = {
+  const chip: StatusChipProps = {
     color: REQUIREMENT_LABEL_COLOR[level],
     label: level,
-    variant: CHIP_PROPS.VARIANT.STATUS,
   };
   if (level !== REQUIREMENT_LABEL.REQUIRED) return { chip };
   const bioNetworks = row.original.annotations?.bioNetworks;
