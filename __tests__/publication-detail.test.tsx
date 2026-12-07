@@ -22,7 +22,8 @@ describe("PublicationDetail", () => {
       backgroundColor: PALETTE.SMOKE_MAIN,
       boxShadow: `0 0 0 2px ${PALETTE.COMMON_WHITE}`,
     });
-    // A tab stop, so keyboard users can open the tooltip and reach the links.
+    // A tab stop, so keyboard users can open the tooltip and read the link names;
+    // #3486 makes the links themselves reachable by keyboard.
     expect(tag).toHaveAttribute("tabindex", "0");
     fireEvent.mouseOver(label);
     const tooltip = await screen.findByRole("tooltip");
