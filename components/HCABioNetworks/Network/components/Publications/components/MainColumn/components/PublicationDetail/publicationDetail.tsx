@@ -25,6 +25,7 @@ export const PublicationDetail = ({
       <span>
         {showNTag ? (
           <Tooltip
+            describeChild
             disableInteractive={false}
             placement="top"
             title={

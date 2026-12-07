@@ -29,6 +29,9 @@ describe("PublicationDetail", () => {
     const tooltip = await screen.findByRole("tooltip");
     expect(tooltip).toHaveTextContent("Single nucleus RNAseq");
     expect(tooltip).toHaveTextContent("Isolation of Nuclei");
+    // The open tooltip describes the tag rather than naming it, so the tag keeps "2 protocols" as its name.
+    expect(tag).toHaveAttribute("aria-describedby", tooltip.id);
+    expect(tag).not.toHaveAttribute("aria-labelledby");
   });
 
   it("renders a single link as the link, with no count tag", () => {
