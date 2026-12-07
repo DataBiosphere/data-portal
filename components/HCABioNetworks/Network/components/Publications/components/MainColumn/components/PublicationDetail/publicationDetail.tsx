@@ -2,7 +2,8 @@ import {
   Link,
   LinkProps,
 } from "@databiosphere/findable-ui/lib/components/Links/components/Link/link";
-import { Chip, Tooltip } from "@mui/material";
+import { NTagChip } from "@databiosphere/findable-ui/lib/contracts/cc/NTagChip/nTagChip";
+import { Tooltip } from "@mui/material";
 import { JSX } from "react";
 import { Links } from "./publicationDetail.styles";
 
@@ -24,6 +25,7 @@ export const PublicationDetail = ({
       <span>
         {showNTag ? (
           <Tooltip
+            describeChild
             disableInteractive={false}
             placement="top"
             title={
@@ -34,7 +36,7 @@ export const PublicationDetail = ({
               </Links>
             }
           >
-            <Chip label={`${links.length} ${nTagLabel}`} variant="ntag" />
+            <NTagChip label={`${links.length} ${nTagLabel}`} tabIndex={0} />
           </Tooltip>
         ) : (
           <Link label={links[0].label} url={links[0].url} />

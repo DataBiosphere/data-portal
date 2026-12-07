@@ -20,7 +20,7 @@
     "test:diff-coverage": "uv run --locked --isolated diff-cover coverage/cobertura-coverage.xml --compare-branch origin/${BASE:-main} --fail-under 80"
   },
   "dependencies": {
-    "@databiosphere/findable-ui": "^63.0.0",
+    "@databiosphere/findable-ui": "^64.0.0",
     "@emotion/react": "^11",
     "@emotion/server": "^11",
     "@emotion/styled": "^11",

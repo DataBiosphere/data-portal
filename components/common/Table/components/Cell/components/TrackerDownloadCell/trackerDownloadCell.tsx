@@ -1,6 +1,6 @@
 import { StyledIconButton } from "@/components/common/Table/components/Cell/components/CXGDownloadCell/cxgDownloadCell.styles";
-import { DownloadIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DownloadIcon/downloadIcon";
 import { useDialog } from "@databiosphere/findable-ui/lib/components/common/Dialog/hooks/useDialog";
+import { DownloadIcon } from "@databiosphere/findable-ui/lib/contracts/cc/icons/DownloadIcon/downloadIcon";
 import { ICON_BUTTON_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/iconButton";
 import { Fragment, JSX } from "react";
 import { Dialog } from "./components/Dialog/dialog";
