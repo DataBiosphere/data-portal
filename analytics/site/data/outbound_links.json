@@ -1,1802 +1,502 @@
 [
   {
     "link": "https://cellxgene.cziscience.com/e/9f222629-9e39-47d0-b83f-e08d610c7479.cxg/",
-    "clicks": 193,
-    "change": -0.20521619766643795
+    "clicks": 120,
+    "change": -0.16216216216216217
   },
   {
     "link": "https://cellxgene.cziscience.com/e/8e10f1c4-8e98-41e5-b65f-8cd89a887122.cxg/",
-    "clicks": 131,
-    "change": -0.11962365591397861
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/d6505c89-c43d-4c28-8c4f-7351a5fd5528.cxg/",
-    "clicks": 101,
-    "change": -0.060173697270471505
-  },
-  {
-    "link": "https://github.com/LungCellAtlas/HLCA",
-    "clicks": 64,
-    "change": -0.2353643966547193
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/066943a2-fdac-4b29-b348-40cede398e4e.cxg/",
-    "clicks": 58,
-    "change": -0.3237465993004275
-  },
-  {
-    "link": "https://doi.org/10.1038/s41591-023-02327-2",
-    "clicks": 46,
-    "change": -0.032258064516129004
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/6f6d381a-7701-4781-935c-db10d30de293",
-    "clicks": 33,
-    "change": -0.18114143920595527
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dbb5ad81-1713-4aee-8257-396fbabe7c6e.h5ad",
-    "clicks": 33,
-    "change": -0.305750350631136
+    "clicks": 86,
+    "change": -0.25322128851540615
   },
   {
     "link": "https://cellxgene.cziscience.com/e/b165f033-9dec-468a-9248-802fc6902a74.cxg/",
-    "clicks": 33,
-    "change": -0.4930875576036866
+    "clicks": 84,
+    "change": 4.425
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/4cb45d80-499a-48ae-a056-c71ac3552c94.h5ad",
-    "clicks": 25,
-    "change": 0.008064516129032251
+    "link": "https://celltype.info/project/1070/dataset/3544",
+    "clicks": 55,
+    "change": 0.8333333333333333
   },
   {
-    "link": "https://cells.ucsc.edu/?ds=retina+hrca+atac",
+    "link": "https://celltype.info/project/1035/dataset/3409",
+    "clicks": 45,
+    "change": 0.05681818181818188
+  },
+  {
+    "link": "https://github.com/LungCellAtlas/HLCA",
+    "clicks": 43,
+    "change": -0.19212121212121214
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/d6505c89-c43d-4c28-8c4f-7351a5fd5528.cxg/",
+    "clicks": 41,
+    "change": -0.18525641025641026
+  },
+  {
+    "link": "https://doi.org/10.1038/s41586-024-07571-1",
+    "clicks": 40,
+    "change": 12.777777777777777
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/066943a2-fdac-4b29-b348-40cede398e4e.cxg/",
+    "clicks": 39,
+    "change": -0.26727272727272733
+  },
+  {
+    "link": "https://celltype.info/project/1070/dataset/3548",
+    "clicks": 35,
+    "change": 0.8083333333333333
+  },
+  {
+    "link": "https://celltype.info/project/1030",
+    "clicks": 32,
+    "change": 0.32266666666666666
+  },
+  {
+    "link": "https://celltype.info/project/1070/dataset/3546",
+    "clicks": 28,
+    "change": 0.37777777777777777
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/collections/6f6d381a-7701-4781-935c-db10d30de293",
     "clicks": 24,
-    "change": -0.29618768328445755
+    "change": 0.033333333333333215
   },
   {
-    "link": "https://doi.org/10.1126/science.add7046",
-    "clicks": 22,
-    "change": -0.3548387096774194
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/756a5b42-fbf9-4076-a7de-8c4ba34dc629.h5ad",
-    "clicks": 20,
-    "change": -0.19354838709677424
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/d7f5d8d0-6150-48d7-b094-c34286ad11a1.cxg/",
-    "clicks": 17,
-    "change": 0.2655086848635235
-  },
-  {
-    "link": "https://doi.org/10.1038/s41588-025-02454-1",
-    "clicks": 17,
-    "change": null
-  },
-  {
-    "link": "https://www.humancellatlas.org/register",
-    "clicks": 16,
-    "change": -0.530791788856305
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/be41a86a-b606-4b1c-8055-32f334898775.cxg/",
-    "clicks": 15,
-    "change": 0.4516129032258063
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6eb388aa-9aa4-41a6-8d87-55385a4faea2.h5ad",
-    "clicks": 15,
-    "change": 0.6129032258064515
-  },
-  {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 15,
-    "change": 0.6129032258064515
-  },
-  {
-    "link": "https://doi.org/10.1101/2023.11.07.566105",
-    "clicks": 13,
-    "change": -0.49677419354838703
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/6725ee8e-ef5b-4e68-8901-61bd14a1fe73.cxg/",
-    "clicks": 13,
-    "change": 2.1451612903225805
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
-    "clicks": 13,
-    "change": -0.10138248847926268
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
-    "clicks": 10,
-    "change": -0.4623655913978495
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/569bce19-14c3-436f-bebf-543e5ea025dc.cxg/",
-    "clicks": 9,
-    "change": 1.1774193548387095
-  },
-  {
-    "link": "https://github.com/RCHENLAB/HRCA_reproducibility",
-    "clicks": 8,
-    "change": -0.22580645161290325
+    "link": "https://doi.org/10.1038/s41591-023-02327-2",
+    "clicks": 23,
+    "change": -0.04933333333333345
   },
   {
     "link": "https://cellxgene.cziscience.com/e/f7d003d4-40d5-4de8-858c-a9a8b48fcc67.cxg/",
+    "clicks": 23,
+    "change": 6.922222222222222
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/d7f5d8d0-6150-48d7-b094-c34286ad11a1.cxg/",
+    "clicks": 21,
+    "change": -0.30000000000000004
+  },
+  {
+    "link": "https://doi.org/10.1038/s41586-024-08172-8",
+    "clicks": 18,
+    "change": 5.2
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/52f18bc3-52d9-487b-bf8f-f0b7aa684b09.cxg/",
+    "clicks": 18,
+    "change": null
+  },
+  {
+    "link": "https://doi.org/10.1126/science.add7046",
+    "clicks": 17,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/5f863718-02a6-46cb-83e7-52be988b915b.h5ad",
+    "clicks": 17,
+    "change": -0.024074074074074026
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/700aed19-c16e-4ba8-9191-07da098a8626.cxg/",
+    "clicks": 17,
+    "change": 4.855555555555555
+  },
+  {
+    "link": "https://doi.org/10.1038/s41588-024-01688-9",
+    "clicks": 17,
+    "change": 0.4638888888888888
+  },
+  {
+    "link": "https://cells.ucsc.edu/?ds=retina+hrca+atac",
+    "clicks": 16,
+    "change": -0.027450980392156987
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
+    "clicks": 15,
+    "change": 0.1071428571428572
+  },
+  {
+    "link": "https://doi.org/10.1038/s41588-025-02454-1",
+    "clicks": 14,
+    "change": -0.3710144927536232
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/688185ad-11c2-4172-a53a-f4f1f4076860.h5ad",
+    "clicks": 12,
+    "change": -0.3111111111111111
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/be41a86a-b606-4b1c-8055-32f334898775.cxg/",
+    "clicks": 11,
+    "change": 0.6238095238095238
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/3a805b8d-c9d8-4c9b-881f-0eefa635974d.cxg/",
+    "clicks": 10,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://celltype.info/project/1070/dataset/3547",
+    "clicks": 10,
+    "change": 2.444444444444444
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/40e79234-65e8-45e9-b555-5c663154a108.cxg/",
+    "clicks": 10,
+    "change": 0.7222222222222221
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-all-lineages-r1.h5ad",
+    "clicks": 10,
+    "change": 1.583333333333333
+  },
+  {
+    "link": "https://www.humancellatlas.org/data-release-policy/",
+    "clicks": 9,
+    "change": -0.07000000000000006
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/6725ee8e-ef5b-4e68-8901-61bd14a1fe73.cxg/",
+    "clicks": 9,
+    "change": 0.3285714285714285
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-epithelial-r1.h5ad",
+    "clicks": 9,
+    "change": 2.1
+  },
+  {
+    "link": "https://docs.google.com/document/d/1CqL_t2CMcZF257rvjObDR_2WejsQ019rgUoX0YPJggM/edit#heading=h.56vfd",
+    "clicks": 9,
+    "change": 0.16249999999999987
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-myeloid-r1.h5ad",
+    "clicks": 8,
+    "change": 0.18095238095238098
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/937f8304-300e-46ff-a84c-28df40b59d2b.h5ad",
+    "clicks": 8,
+    "change": -0.5137254901960785
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/776a1e4a-f141-49bb-9978-d0588a4cee9f.cxg/",
+    "clicks": 8,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://www.humancellatlas.org/register",
     "clicks": 7,
-    "change": -0.8007590132827325
+    "change": -0.44358974358974357
+  },
+  {
+    "link": "https://github.com/NoahWex/iHBCAv1_cap",
+    "clicks": 7,
+    "change": 0.8083333333333333
   },
   {
     "link": "https://github.com/linnarsson-lab/adult-human-brain",
     "clicks": 7,
-    "change": -0.5161290322580645
+    "change": -0.5177777777777778
   },
   {
-    "link": "https://www.humancellatlas.org/data-release-policy/",
+    "link": "https://celltype.info/project/1070/dataset/3545",
+    "clicks": 7,
+    "change": 0.2055555555555555
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/bef677f9-90fa-4cc4-a0f8-6892c6f646bb.h5ad",
+    "clicks": 7,
+    "change": -0.1962962962962962
+  },
+  {
+    "link": "https://creativecommons.org/licenses/by/4.0/",
     "clicks": 6,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/975fd2d3-1982-47a1-9ef7-8cde3345f219.cxg/",
-    "clicks": 6,
-    "change": 0.4516129032258063
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/4976b234-9028-4b4b-8a2f-8ac59d636219.cxg/",
-    "clicks": 6,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c426f20f-e853-4370-8c5f-842e83c3c1e3.h5ad",
-    "clicks": 6,
-    "change": -0.5852534562211982
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/3a805b8d-c9d8-4c9b-881f-0eefa635974d.cxg/",
-    "clicks": 6,
-    "change": 0.16129032258064502
-  },
-  {
-    "link": "https://docs.google.com/document/d/1CqL_t2CMcZF257rvjObDR_2WejsQ019rgUoX0YPJggM/edit#heading=h.56vfd",
-    "clicks": 6,
-    "change": -0.6129032258064516
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/40e79234-65e8-45e9-b555-5c663154a108.cxg/",
-    "clicks": 6,
-    "change": -0.27419354838709686
-  },
-  {
-    "link": "https://docs.google.com/document/d/1CqL_t2CMcZF257rvjObDR_2WejsQ019rgUoX0YPJggM/edit#heading=h.3shy5",
-    "clicks": 5,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/95ce06a0-7de9-4ab2-bcd1-a6625f55e7e3.cxg/",
-    "clicks": 5,
-    "change": 0.20967741935483852
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9b1fabc2-beef-4e64-a443-80c29f391447.h5ad",
-    "clicks": 5,
-    "change": 0.20967741935483852
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/776a1e4a-f141-49bb-9978-d0588a4cee9f.cxg/",
-    "clicks": 5,
-    "change": 0.6129032258064515
-  },
-  {
-    "link": "https://doi.org/10.1038/s41588-025-02182-6",
-    "clicks": 5,
-    "change": 3.838709677419354
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/e404d417-56e4-40a5-b3c6-69e9f92d8cbd.cxg/",
-    "clicks": 4,
-    "change": -0.22580645161290325
-  },
-  {
-    "link": "https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/3.1.0/schema.md",
-    "clicks": 4,
-    "change": 0.9354838709677418
+    "change": 2.1
   },
   {
     "link": "https://www.humancellatlas.org/",
-    "clicks": 4,
-    "change": 0.29032258064516125
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e36ae914-9603-48d6-bb9c-576fc956c1d9.h5ad",
-    "clicks": 4,
-    "change": 2.8709677419354835
+    "clicks": 5,
+    "change": 0.2916666666666665
   },
   {
     "link": "https://cellxgene.cziscience.com/e/547b47fa-d4e4-439e-bace-5b3b0f45fa23.cxg/",
-    "clicks": 3,
-    "change": -0.4193548387096775
+    "clicks": 5,
+    "change": 4.166666666666666
   },
   {
-    "link": "https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/3.1.0/schema.md",
-    "clicks": 3,
-    "change": -0.032258064516129115
+    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
+    "clicks": 5,
+    "change": -0.261904761904762
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/0325478a-9b52-45b5-b40a-2e2ab0d72eb1.cxg/",
-    "clicks": 3,
-    "change": 0.4516129032258063
+    "link": "https://datasets.cellxgene.cziscience.com/e5de1555-9551-4f2d-9084-84f1dd8b3fb6.h5ad",
+    "clicks": 5,
+    "change": null
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/470565f2-5afc-456a-b617-18e4496c04fd.cxg/",
-    "clicks": 3,
-    "change": 0.4516129032258063
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb.cxg/",
-    "clicks": 3,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/c3aa4f95-7a18-4a7d-8dd8-ca324d714363.cxg/",
-    "clicks": 3,
-    "change": -0.4193548387096775
-  },
-  {
-    "link": "https://doi.org/10.1126/science.adf6812",
-    "clicks": 3,
-    "change": -0.4193548387096775
-  },
-  {
-    "link": "https://doi.org/10.1038/s41586-024-08172-8",
-    "clicks": 3,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://drive.google.com/drive/folders/1ngcIgKBV9OUM1pPO-CDRH6ZIpyiSpamu?usp=sharing",
-    "clicks": 3,
-    "change": -0.5852534562211982
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/a5d5c529-8a1f-40b5-bda3-35208970070d.cxg/",
-    "clicks": 3,
-    "change": 1.9032258064516125
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/6282a908-f162-44a2-99a3-8a942e4271b2",
-    "clicks": 3,
-    "change": 1.9032258064516125
+    "link": "https://datasets.cellxgene.cziscience.com/a0866f01-2a0e-4984-8a93-e5e829685e75.h5ad",
+    "clicks": 5,
+    "change": 1.583333333333333
   },
   {
     "link": "https://github.com/theislab/neural_organoid_atlas",
-    "clicks": 3,
-    "change": -0.032258064516129115
+    "clicks": 5,
+    "change": 0.2916666666666665
   },
   {
-    "link": "https://creativecommons.org/licenses/by/4.0",
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/ihbca-v1-all-breast-cells-r1",
+    "clicks": 5,
+    "change": 0.2916666666666665
+  },
+  {
+    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
+    "clicks": 5,
+    "change": 0.2916666666666665
+  },
+  {
+    "link": "https://doi.org/10.1038/s41590-025-02241-4",
+    "clicks": 5,
+    "change": 4.166666666666666
+  },
+  {
+    "link": "https://doi.org/10.1016/j.jcmgh.2022.02.007",
+    "clicks": 5,
+    "change": null
+  },
+  {
+    "link": "https://doi.org/10.1016/j.jcmgh.2025.101665",
+    "clicks": 5,
+    "change": null
+  },
+  {
+    "link": "https://doi.org/10.1126/science.abl4896",
+    "clicks": 5,
+    "change": null
+  },
+  {
+    "link": "https://doi.org/10.1371/journal.pbio.3002124",
+    "clicks": 5,
+    "change": 4.166666666666666
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
+    "clicks": 4,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://github.com/HCA-integration/hca-gut-atlas-downstream",
+    "clicks": 4,
+    "change": -0.6555555555555556
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-lymphoid-r1.h5ad",
+    "clicks": 4,
+    "change": 0.37777777777777777
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/69264ae8-ebac-49a4-8c2b-8180a3ff2ba8.h5ad",
+    "clicks": 4,
+    "change": 0.37777777777777777
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/127a3c9a-7bcb-4362-a73e-e60fd67f5bae.h5ad",
+    "clicks": 4,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/7a0a8891-9a22-4549-a55b-c2aca23c3a2a.cxg/",
+    "clicks": 4,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/c4b03352-af8d-492a-8d6b-40f304e0a122.cxg/",
+    "clicks": 4,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/975fd2d3-1982-47a1-9ef7-8cde3345f219.cxg/",
+    "clicks": 3,
+    "change": -0.5571428571428572
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/e404d417-56e4-40a5-b3c6-69e9f92d8cbd.cxg/",
+    "clicks": 3,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/source-datasets/hgca-v1-burclaff-2022-r1.h5ad",
     "clicks": 3,
     "change": null
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/07b1d7c8-5c2e-42f7-9246-26f746cd6013.cxg/",
+    "clicks": 3,
+    "change": null
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/3a7f3ab4-a280-4b3b-b2c0-6dd05614a78c.cxg/",
+    "clicks": 3,
+    "change": 2.1
   },
   {
     "link": "https://cellxgene.cziscience.com/e/c202b243-1aa1-4b16-bc9a-b36241f3b1e3.cxg/",
     "clicks": 3,
-    "change": 1.9032258064516125
+    "change": -0.22499999999999998
   },
   {
-    "link": "https://creativecommons.org/licenses/by/4.0",
+    "link": "https://datasets.cellxgene.cziscience.com/b26c5844-47db-4622-8511-4694abf824e7.h5ad",
     "clicks": 3,
     "change": null
   },
   {
-    "link": "https://creativecommons.org/licenses/by/4.0",
+    "link": "https://cellxgene.cziscience.com/e/5bdc423a-59e6-457d-aa01-debd2c9c564f.cxg/",
+    "clicks": 3,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://github.com/AllenInstitute/human_cross_areal",
     "clicks": 3,
     "change": null
   },
   {
-    "link": "https://github.com/HumanCellAtlas",
-    "clicks": 2,
-    "change": -0.3548387096774194
+    "link": "https://datasets.cellxgene.cziscience.com/a8d79867-3e4d-4026-b2b1-5d0ddd6cb58e.h5ad",
+    "clicks": 3,
+    "change": 0.55
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/collections/de379e5f-52d0-498c-9801-0f850823c847",
+    "clicks": 3,
+    "change": 0.55
+  },
+  {
+    "link": "https://devsystemslab.github.io/HNOCA-tools",
+    "clicks": 3,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
+    "clicks": 3,
+    "change": null
+  },
+  {
+    "link": "https://drive.google.com/drive/folders/1ngcIgKBV9OUM1pPO-CDRH6ZIpyiSpamu?usp=sharing",
+    "clicks": 3,
+    "change": -0.38
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/34e09ab7-5a3f-4865-abe7-114949fe354e.h5ad",
+    "clicks": 3,
+    "change": null
   },
   {
     "link": "https://celltype.info/",
     "clicks": 2,
-    "change": null
+    "change": 0.033333333333333215
   },
   {
-    "link": "https://docs.google.com/document/d/1_afKJSStkN4lmGmKY23NhGWLZulALmgL3JgBcSGRD0c/edit",
+    "link": "https://creativecommons.org/licenses/by/4.0",
     "clicks": 2,
     "change": null
   },
   {
-    "link": "https://celltype.info/docs/exploring-cell-labels",
+    "link": "https://celltype.info/project/1041/dataset/3421",
     "clicks": 2,
-    "change": 0.9354838709677418
+    "change": 1.0666666666666664
   },
   {
-    "link": "https://github.com/HumanCellAtlas",
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/source-datasets/ihbca-v1-kumar-2023-r1.h5ad",
     "clicks": 2,
     "change": null
-  },
-  {
-    "link": "https://twitter.com/humancellatlas",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://www.linkedin.com/company/human-cell-atlas",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://www.humancellatlas.org/biological-networks/",
-    "clicks": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "link": "https://app.terra.bio/",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas/metadata-schema",
-    "clicks": 2,
-    "change": -0.5161290322580645
   },
   {
     "link": "https://cellxgene.cziscience.com/e/459dc9de-9ab8-4e4d-ac44-182595b1c18b.cxg/",
     "clicks": 2,
-    "change": -0.3548387096774194
+    "change": 0.033333333333333215
   },
   {
     "link": "https://cellxgene.cziscience.com/e/8c0a3574-b0ad-4e4f-b5d3-d1a743b00d4a.cxg/",
     "clicks": 2,
-    "change": 0.9354838709677418
+    "change": -0.3111111111111111
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/3e1d8682-5b40-418f-9c39-13533847166e.h5ad",
+    "link": "https://cellxgene.cziscience.com/e/95ce06a0-7de9-4ab2-bcd1-a6625f55e7e3.cxg/",
     "clicks": 2,
-    "change": null
+    "change": -0.3111111111111111
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/f3b819f5-cf47-4faf-a5fc-563098ea9d99.h5ad",
+    "link": "https://datasets.cellxgene.cziscience.com/25f1558d-c1f8-49f8-addc-b778d8cbd4aa.h5ad",
     "clicks": 2,
-    "change": -0.5161290322580645
+    "change": -0.3111111111111111
   },
   {
     "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
     "clicks": 2,
-    "change": -0.6774193548387097
+    "change": -0.3111111111111111
+  },
+  {
+    "link": "https://github.com/CellDiscoveryNetwork/MetaManager",
+    "clicks": 2,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-stroma-r1.h5ad",
+    "clicks": 2,
+    "change": 1.0666666666666664
   },
   {
     "link": "https://api.cellxgene.cziscience.com/curation/ui/#/",
     "clicks": 2,
-    "change": null
+    "change": -0.4833333333333334
   },
   {
-    "link": "https://www.humancellatlas.org/data-release-policy",
+    "link": "https://cellxgene.cziscience.com/e/19b21f40-db42-4a71-a0d6-913e83b17784.cxg/",
     "clicks": 2,
     "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/090da8ea-46e8-40df-bffc-1f78e1538d27.cxg/",
-    "clicks": 2,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/5bc23cb2-8cfc-4960-bab1-c3027fbeefc4.cxg/",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/7a0a8891-9a22-4549-a55b-c2aca23c3a2a.cxg/",
-    "clicks": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/9ec34295-ab16-47e2-af33-b884143e520b.cxg/",
-    "clicks": 2,
-    "change": -0.7235023041474654
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/c4b03352-af8d-492a-8d6b-40f304e0a122.cxg/",
-    "clicks": 2,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/e1f595f6-ba2c-495e-9bee-7056f116b1e4.cxg/",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/47560e16-9903-466f-bd3b-635f2717fcc2.h5ad",
-    "clicks": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/4d7c7db1-475f-4f35-98db-66bb39e7b091.h5ad",
-    "clicks": 2,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c6d922b1-e5fb-4907-875a-d0a30305dbb0.h5ad",
-    "clicks": 2,
-    "change": -0.6774193548387097
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e03b8c66-ef87-4f40-939d-5e5c1a2d1777.h5ad",
-    "clicks": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "link": "https://dx.doi.org/10.5281/zenodo.7561827",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c49c8589-0221-4955-b547-270f8d67d13f.h5ad",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/de379e5f-52d0-498c-9801-0f850823c847",
-    "clicks": 2,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/65764c99-c703-44ec-b857-5504b47b0789.h5ad",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/2190bd4d-3be0-4bf7-8ca8-8d6f71228936.cxg/",
-    "clicks": 2,
-    "change": -0.6774193548387097
   },
   {
     "link": "https://cellxgene.cziscience.com/e/a56f1a6b-071c-4780-9832-33ca9b8fb391.cxg/",
     "clicks": 2,
-    "change": -0.3548387096774194
+    "change": 1.0666666666666664
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/cfa755c1-48c5-4336-94f4-aa95eca4fbd5.cxg/",
+    "link": "https://datasets.cellxgene.cziscience.com/662fd10e-d3a1-4098-a54d-2d4e1efa6d83.h5ad",
     "clicks": 2,
     "change": null
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/fe1a73ab-a203-45fd-84e9-0f7fd19efcbd.cxg/",
+    "link": "https://datasets.cellxgene.cziscience.com/8865ca95-6a4c-426a-8452-6a00de40cbfb.h5ad",
     "clicks": 2,
-    "change": 0.9354838709677418
+    "change": null
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/71a2191e-897c-4332-8620-07562a80f60f.h5ad",
+    "link": "https://datasets.cellxgene.cziscience.com/b27d9223-0ce9-42de-8e5d-58b8d06d90b9.h5ad",
     "clicks": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "link": "https://creativecommons.org/licenses/by/4.0/",
-    "clicks": 1,
-    "change": -0.8064516129032258
-  },
-  {
-    "link": "https://www.humancellatlas.org/register",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://celltype.info/",
-    "clicks": 1,
     "change": null
   },
   {
-    "link": "https://celltype.info/docs/entering-cell-annotation-metadata",
-    "clicks": 1,
+    "link": "https://datasets.cellxgene.cziscience.com/c7b341b9-1747-4c93-9788-d0c7ca627101.h5ad",
+    "clicks": 2,
     "change": null
   },
   {
-    "link": "https://twitter.com/humancellatlas",
-    "clicks": 1,
+    "link": "https://datasets.cellxgene.cziscience.com/d8c637a7-1dba-40e1-90f2-ddfdbe03fd3b.h5ad",
+    "clicks": 2,
     "change": null
   },
   {
-    "link": "https://github.com/cellgeni/sceasy",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas/dcp2/blob/main/docs/dcp2_system_design.rst#terra-data-repository-s",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://support.terra.bio/hc/en-us/sections/4407099323675-Terra-Data-Repository",
-    "clicks": 1,
-    "change": -0.6774193548387097
-  },
-  {
-    "link": "http://linnarssonlab.org/loompy/index.html#",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://broadinstitute.github.io/warp/docs/Pipelines/Optimus_Pipeline/Loom_schema",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://satijalab.org/seurat/index.html",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.era.nih.gov/register-accounts/understanding-era-commons-accounts.htm",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/DataBiosphere/data-portal/releases/tag/v2.10.0",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/21cd5c5d-a765-4c99-9d2d-0ef7eb108f22.h5ad",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.humancellatlas.org/data-release-policy",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.researchsquare.com/article/rs-3471275/v1",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.humancellatlas.org/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/03d38670-1444-4001-bc53-9936e61d9b20.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/095940cb-7422-4510-96e2-cbafd961eb88.cxg/",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/0d7f4c06-a6bd-47d2-a42b-3a7196704f77.cxg/",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/18500fcd-9960-49cb-8a8e-7d868dc14efe.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/3f31f8ce-bbf6-4df8-8203-aa240ed03026.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/4724c395-0c46-46d2-81f7-60fd271fb488.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/52f18bc3-52d9-487b-bf8f-f0b7aa684b09.cxg/",
-    "clicks": 1,
-    "change": -0.9560117302052786
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/59923449-e303-43e6-9e63-03ef92f5ebd1.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/64767efb-49b0-4562-a1bd-e619a5d9db41.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/6538ce1b-7949-405f-b01c-a2c3e876baee.cxg/",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/6ed0bb6c-a9e3-4ba6-9436-7c8fd4e206f0.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/700aed19-c16e-4ba8-9191-07da098a8626.cxg/",
-    "clicks": 1,
-    "change": -0.9490662139219015
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/70e4f35b-c98c-45a1-9aa9-2053b07315dd.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/7b316f62-7fa0-4b95-bac9-e90866038a85.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/7c1c3d47-3166-43e5-9a95-65ceb2d45f78.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/7db0c178-b0a4-442f-ba54-e9e1633a84bb.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/900fdf13-150d-4695-9f8c-4c09105ba2eb.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/98113e7e-f586-4065-a26a-60aa702f8d1c.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/acae7679-d077-461c-b857-ee6ccfeb267f.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/ca20e2ac-5676-4158-b5d0-0c2b15898b19.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/ecd9230d-c571-4dab-abd3-8b54c74833f0.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f16f4108-7873-4035-9989-3748da1a7ff1.cxg/",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f3565fda-499a-4d20-bd92-563c09954c42.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f5a04dff-d394-4023-8811-65494e8bb11d.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/092e1356-9f70-472c-9602-cf138d73004a.h5ad",
-    "clicks": 1,
-    "change": -0.7580645161290323
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/16f45317-3f4b-4aff-9188-18dc7dfcce4a.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/1ba132b2-3315-4b1f-ae3b-f00697de1179.h5ad",
-    "clicks": 1,
-    "change": -0.6774193548387097
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/2095f0dc-17d8-4892-b6ea-881346c94744.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/21219bf7-8a8c-4bf6-b0f3-c45968b6d856.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/265dbbea-c475-446a-a139-bcfa97af7f5f.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/3e44aa82-b4b1-4bea-b9b6-ff4d673dd5a8.h5ad",
-    "clicks": 1,
-    "change": -0.6774193548387097
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/523ecde0-b191-4d25-b6cb-4ff0b8caea14.h5ad",
-    "clicks": 1,
-    "change": -0.8617511520737327
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5398703a-a2c9-4e91-8877-68a3d18f9675.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/619a6836-50c5-48bf-b84d-1d7ba6042692.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/61f32943-6911-4f68-a38f-b72a8f898c92.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/691a3b9b-8733-45dd-8eee-9cdcf3dd7e9d.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6b539644-8d22-43a8-a3da-093202204967.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/77858702-46f0-4b9d-b720-548bb05988f6.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/93209fe2-fcfb-453d-87cc-c0c390239cff.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9a886e03-dc5a-4b25-a515-4d705e850b0b.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9f611317-1fda-4d7f-a898-d6e9e8eb0266.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9fddd586-fb1a-476c-b883-918cbea92d41.h5ad",
-    "clicks": 1,
-    "change": -0.9193548387096774
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/a42c61e2-3619-4aa0-bd82-8aaca2c997d7.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/a7bde6b6-65f2-410e-843f-1776963a73f3.h5ad",
-    "clicks": 1,
-    "change": -0.7580645161290323
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/ac61f608-f203-4103-8db6-1d11d4c421b1.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b02a2820-92c8-4062-8b57-6206ad5a5b9d.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b31d3e05-d887-426e-9e6c-95037ec88e47.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b7d7859d-f98c-49f9-9ebd-50b12280bf4a.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c053bd03-4dd1-4045-a677-cc9b0a8c326a.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c8629c88-986b-48bb-9663-83325af5be5c.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d126b375-c8a8-4cb9-bb56-1077c41d6c4f.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d8b1ebf6-b2d2-4da9-ab9b-b57c283869ed.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dc0fcd8d-d827-459e-893d-6d4cc92d3488.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/f9a24eee-0149-418c-aaed-f57d4575c0b4.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://github.com/DataBiosphere/data-portal/commit/cb20f5052d11883f8784e0d0b583ca951bdc0458",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 1,
-    "change": -0.8617511520737327
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/716a4acc-919e-4326-9672-ebe06ede84e6.cxg/",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/8d1dd010-5cbc-43fb-83f8-e0de8e8517da.cxg/",
-    "clicks": 1,
-    "change": -0.7580645161290323
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/9c63201d-bfd9-41a8-bbbc-18d947556f3d.cxg/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dfba29ea-d368-44c2-bb35-69d3e8f730ce.h5ad",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/35928d1c-36fc-4f93-9a8d-0b921ab41745",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://doi.org/10.35077/g.609",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/AllenInstitute/human_cross_areal",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://knowledge.brain-map.org/data/3XNMGDZAHJR0CGM2Z5V/summary",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://portal.brain-map.org/atlases-and-data/rnaseq/human-mtg-smart-seq",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.science.org/collections/brain-cell-census",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e26c99e1-97d2-4636-b1d4-b1640a4c3248.h5ad",
-    "clicks": 1,
-    "change": -0.9120234604105572
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/aea3d8eb-82a7-4479-b902-3cca4c9300ee.h5ad",
-    "clicks": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "link": "https://devsystemslab.github.io/HNOCA-tools",
-    "clicks": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/DataBiosphere/data-portal/releases/tag/v2.11.0",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.facebook.com/humancellatlas",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://twitter.com/humancellatlas",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://www.humancellatlas.org/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://www.linkedin.com/company/human-cell-atlas",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas/metadata-schema",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9f13ed5d-aadb-4dba-93da-1680fdf8588d.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/ab675437-97bc-499c-a4ee-977a6bd414ec.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b4b58102-d03b-47b9-93b1-ed419b042de7.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d394204c-dc6f-4c82-ae66-c6d00addbf43.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://github.com/HumanCellAtlas",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://www.humancellatlas.org/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://www.linkedin.com/company/human-cell-atlas",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "http://sea-ad.org/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/182f6a56-7360-4924-a74e-1772e07b3031.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/2185eb07-22e2-4209-b3c8-7111afc6aa90.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/22658f4f-9268-41ad-8828-cc53f4baa9fa.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/35090826-f636-40c1-a3ef-4466beeab9f8.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/3a7f3ab4-a280-4b3b-b2c0-6dd05614a78c.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/40569510-2282-461b-84df-6218ef208e0e.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/46ff9dc2-3d87-4b36-91aa-ffa8aa13c52e.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/50dc91a1-36b6-472a-b884-7307b6961ab1.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/52ea546e-9229-40ef-b048-a2e694dd73e8.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/715327a6-7978-4896-ba91-69d6b04dbbfb.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/8ba5453f-7fab-4702-a3a6-4021b1f31a7a.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/949ec7fc-ac54-47c9-bb6f-ee9e67688cce.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/a59ba9fa-1407-4f15-8c56-d3637421570d.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/bdb26abd-f4ba-4ea3-8862-c2340e7a4f55.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/c4dd26a8-d956-4bee-a233-44b573f2ce27.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/d2514440-d747-4d8d-b2c7-b58ef8b71fbe.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/db1d2c1b-2ee1-45d5-9d53-69a327cd77e6.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/e4710a02-8abc-48d5-a3e8-9ae7e9d79bdb.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f9034091-2e8f-4ac6-9874-e7b7eb566824.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/0364d7c3-bdc3-41c1-b695-1552303d1d21.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/03cda6d5-9f1e-47cd-be19-bfeaa5b53156.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/090a448d-1dcc-4e4b-861a-6bed3867b6e0.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/10d4193c-21d6-49fd-a816-9720789d50bd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/11c13969-2a73-4c03-b5df-db75f5fa79ef.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/14315534-22cd-42d7-a30d-748bae2b6dc6.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/20ab3241-2bec-4cfe-b3cd-11e2be37bd6f.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/210a9646-d782-4ba4-8e66-a49e74f08576.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/22260911-4594-484c-828f-09e29782bab6.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/235e5323-6d13-46b6-8d3a-50288c4da995.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/23a82ec6-f68f-4856-bbed-1eeca5de4685.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/277b8474-9f18-4915-a188-c1bf8b33f94d.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/2814d9c1-67d1-4fb9-9c4e-c1ab7f4eb1fd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/2fa8ea1d-2a2e-47fc-9d52-a47a3e26b2f0.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/36cb9021-4bc2-4f9d-8679-8f85d07e79cc.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/39ff2ebd-9342-4183-9383-5aa84861e31b.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/3a9135d9-5b37-4857-afcc-0f0eed3c48bf.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/3b4b6799-5596-4eb2-9fef-2be58065cb89.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/3c1371ab-a400-4af0-9b79-d5b481218055.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/40675695-089f-40d7-805f-57a9c588fdbd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/40bab70d-309f-4803-b7ad-6e709767c10f.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/495d7c3b-757b-4648-b20b-22fe9148008d.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/4c4a0627-800e-4896-b4b5-f21c171c28d2.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/4d0072d5-0f7d-4b3d-8779-f1371b75c00e.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/4d3c5e15-ddcd-4512-ac0d-15665d7d2c81.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/509fbbdd-cb6a-44a4-9a20-b06387b15481.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5868accb-922b-48c7-8289-91b4c709184c.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/589c049b-0ee0-4acd-9d2f-3b678ef42bc6.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5c3b038b-cda5-420d-8872-5e80c661ce02.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5d273f6d-2243-4ab6-8e2b-826589a0ad83.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5e056ba7-7aa1-40fe-bc6e-3532e0de0d59.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/63413646-661e-43a6-a66a-4023d92571fd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/68b9e7a0-1c90-4dd4-9251-73cb08eae3d4.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/69cff479-9608-47c9-bf03-8458ded207b4.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6ba2dff7-e216-46b6-bd58-ace88d7660d4.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6be8ed0c-8433-471c-8cb9-bb2e76920fef.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6c83918f-838e-40a9-b69b-1b8ed4dbce4e.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/6f82e3ac-e8c1-4c5b-8e3e-680c82ec2739.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/704f65a1-5285-4f68-97ce-7b7bda6457eb.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/71a9b881-6e97-409e-819d-bfb6139d0ded.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/71d5bd82-a703-44b7-8737-bdaf9459a693.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/71ffea0b-d536-45c0-8315-762092514b78.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/725b187c-ef79-4240-b6ad-923b7af9702b.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/759de2ae-37f8-4985-9ad1-c71a44590a68.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/77835779-91bb-42b4-af6a-6e611c5698a6.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/7c7e5e03-66fb-40be-b185-183908268513.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/7cae1be1-1fa1-4e53-b2a5-e192706c6f03.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/7d5c6ee7-e83c-4968-97cd-765eb96c986e.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/7f08ecaf-fcbe-4846-9f00-22d9a46e38c2.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/82f09d5d-18f5-4fb2-84f6-a306e32d94bb.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/8519c102-4cd3-4544-975b-7a1e53d763a3.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/85f24f8f-6404-4cc9-a0f0-b1957f8bf2d8.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/860947cd-e9d3-4222-9270-d3fb697943c5.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/89d2f7b4-b9d1-444e-8c58-74137a909bd5.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/8b4eb8ed-5654-4bbf-9085-71dee729ea0a.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/8e9c5e8c-ad85-4558-add6-a0fc026222de.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/8fc058c6-607b-4dd3-b227-f115691d5a90.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/948be90c-5d2e-4699-ac59-6b12cb3be62a.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/96463041-aeb1-4e85-a094-8b4ff0c68c69.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9741b331-0ad3-4ba0-a08a-523a7c232324.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9ae2f4ab-e24e-44a0-a703-47689dd689fa.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9ffc1e1c-a136-44f4-b467-9f9a2823e80e.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/a4ba5cd1-0434-429a-9866-9725f8429101.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/afc277a1-667a-4eb6-ab7a-16f145ee2882.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b11f00b2-77f0-4224-a12f-d6db3fef1fcd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b272a636-2e46-4713-87b9-1cb1c4e1cce7.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b4457d5c-1217-42e0-9374-fd022eebaefc.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b5a2fac7-4ddf-4ed7-a9ff-238ec6ebb1f3.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b81e6129-00d0-4c9b-b044-ef2898451fb6.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b9899031-5b63-42be-bea0-4bbc2a22174e.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b98c8d7f-a2f1-42de-8ec0-779eec76dca1.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/bb314670-1ba5-410f-ac5c-36ae36bb64f3.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/bc4ab68d-0d9a-4def-ac09-5b696d35e0de.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c0717622-cd14-43dd-aacb-3ed03da70c18.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c30d6b06-4301-4885-a557-1be2f2531bee.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c545b9ae-8e4f-438a-996a-41fe0363bd37.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c8edbc80-7c0c-428a-9210-c5b9fa48f444.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c928a71e-6af6-425f-88c7-dc1b6d345cd8.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/cd314393-adec-4c7a-9a24-efe364debbf9.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/cdd8d043-91f1-437b-9a60-8081bdfac6fd.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/ce419f55-31b6-4731-8481-9c7401c904f4.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d36d5bd8-e7fd-437c-b120-a64d3c5109e7.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d3925528-4da6-4466-aa64-62a2438fee63.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d54d6f4a-a453-49e7-b4f8-0b030f61e98a.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d57c9217-3a08-4ec5-b5ea-5bdf80d630b9.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d5a884f4-eda8-4805-ba2f-a0ee1bf19eac.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d5c469f0-27e2-4488-a458-7cb8e5b1ea1c.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d76293e1-be61-4a4b-ae58-14d55031cdb0.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d9ed3415-39f0-4b16-b3b9-9df5be00b84f.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/da177c52-10be-4e77-abe0-6c90bd4f7d82.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dbf4cd2b-2475-4339-9970-0e7e8aa98e4b.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dc9bcb23-3cc6-4210-a38a-c86c527896e8.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/dcef53ee-22ad-4ba8-b6b8-b75a10522161.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/df1a315a-ab92-4716-bb5b-a0056f2a4d37.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e0c5b214-920f-4b51-9dc0-e029910dafa9.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e201c8bd-36fc-4738-943b-afc0e90f252b.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e5055458-86f2-47b5-b999-46165b12cf48.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e628c8b4-3eab-4d38-83b8-4e87a7eea1f4.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/f9fdda20-d54a-433b-816c-e1b6ebfe069d.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/fe6a828e-71a5-4bfd-ad57-2a5cd4c898a5.h5ad",
-    "clicks": 0,
-    "change": -1.0
+    "link": "https://cellxgene.cziscience.com/collections/d17249d2-0e6e-4500-abb8-e6c93fa1ac6f",
+    "clicks": 2,
+    "change": 1.0666666666666664
   },
   {
     "link": "https://cellxgene.cziscience.com/e/5346f9c6-755e-4336-94cc-38706ec00c2f.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/5bdc423a-59e6-457d-aa01-debd2c9c564f.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/e2808a6e-e2ea-41b9-b38c-4a08f1677f02.cxg/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/0cc3b103-ee19-4187-832f-ea77285be599.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/18b86073-1ce0-45ea-a9f7-282acea8c32f.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/2dd00b41-e8d4-4186-b020-bdd5a427a78b.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/390bd7ed-60ba-4630-8d61-d9d46e2d72cf.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/5d917c2f-086d-44c4-80b8-a4aeb3783398.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/686fa217-bac7-49e7-a663-74ff1b9e94c8.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/a9bfb2be-ef8b-4809-bfca-587c0759a4c3.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/bb020764-2e45-45d3-980a-0435fd0f2122.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/bb5da5be-a640-4d8e-b1bb-d5f4c2ee2e70.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c6ada4d5-6134-44d8-84cc-d76eec333725.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/c81e9267-8822-4eab-aad9-dcecccca3fa8.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/cb095b8e-acc5-4aa1-b3e8-eebdca374cb7.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/fc20404d-69ae-4c35-a666-ffb8e3c1b6a1.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "http://catlas.org/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "http://data.nemoarchive.org/biccn/grant/u01_lein/linnarsson/transcriptome/sncell/10x_v3/human/raw/",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://gui.dandiarchive.org/#/dandiset/000026",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/9265a814-c798-45ab-a5f1-c574f46a2137.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/3.1.0/schema.md",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/83b34db4-0319-44ee-b81d-815e3005be30.h5ad",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://doi.org/10.1016/j.cell.2020.11.017",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://doi.org/10.1038/nature22330",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://doi.org/10.1038/s41586-020-1962-0",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://doi.org/10.1038/s41586-021-04330-4",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://doi.org/10.1038/s41586-021-04358-6",
-    "clicks": 0,
-    "change": -1.0
-  },
-  {
-    "link": "https://chanzuckerberg.github.io/single-cell-curation/latest-schema.html",
-    "clicks": 0,
-    "change": -1.0
+    "clicks": 2,
+    "change": 1.0666666666666664
   }
 ]

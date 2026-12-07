@@ -2,16 +2,16 @@
   {
     "event_name": "atlas_page_views",
     "label": "Atlas Pageviews",
-    "current": 2668,
-    "prior": 2821,
-    "change": -0.05423608649415101
+    "current": 2457,
+    "prior": 2639,
+    "change": -0.06896551724137931
   },
   {
     "event_name": "atlas_downloads",
     "label": "Integrated Object Downloads",
-    "current": 160,
-    "prior": 442,
-    "change": -0.6380090497737556,
+    "current": 157,
+    "prior": 122,
+    "change": 0.28688524590163933,
     "detail_file_column": "Integrated Object"
   }
 ]

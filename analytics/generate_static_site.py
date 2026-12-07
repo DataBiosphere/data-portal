@@ -33,10 +33,21 @@ EVENT_PAGE_VIEW = "page_view"
 EVENT_OUTBOUND_CLICK = "outbound_link_clicked"
 
 # Synced from constants/networks.ts — update when atlases change
+# An atlas without "cxg_id" has no CELLxGENE collection to read titles from
 ATLASES = {
+    "breast-v1-0": {
+        "name": "integrated Human Breast Cell Atlas (iHBCA) v1",
+    },
     "retina-v1-0": {
         "name": "Single-cell atlas of the human retina v1.0",
         "cxg_id": "4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
+    },
+    "gut-v1-0": {
+        "name": "Human Gut Cell Atlas (HGCA) v1.0",
+    },
+    "liver-v1-0": {
+        "name": "Human Liver Cell Atlas (HLiCA) v1.0",
+        "cxg_id": "059202e1-1f1b-483f-9151-f3a25a380c39",
     },
     "lung-v1-0": {
         "name": "The integrated Human Lung Cell Atlas (HLCA) v1.0",
@@ -67,6 +78,8 @@ def fetch_h5ad_title_map():
     """Fetch CELLxGENE collections and build a mapping from .h5ad URL to dataset title."""
     url_to_title = {}
     for slug, atlas in ATLASES.items():
+        if "cxg_id" not in atlas:
+            continue
         try:
             resp = requests.get(f"{CXG_API_BASE}/{atlas['cxg_id']}", timeout=30)
             resp.raise_for_status()
@@ -178,6 +191,9 @@ def main():
             ],
         },
         title_resolver=resolve_atlas_titles,
+        filter_selections=False,
+        file_downloads=False,
+        file_download_events=False,
     )
 
 

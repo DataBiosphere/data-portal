@@ -1,897 +1,502 @@
 [
   {
     "page": "/",
-    "views": 5512,
-    "change": -0.14625583412498444
+    "views": 4948,
+    "change": 0.19154820166239395
   },
   {
     "page": "/hca-bio-networks/lung/atlases/lung-v1-0",
-    "views": 1040,
-    "change": -0.13609303613457002
+    "views": 652,
+    "change": -0.03614687649022419
   },
   {
     "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0",
-    "views": 849,
-    "change": -0.08404358614737295
+    "views": 642,
+    "change": -0.028696925329429024
   },
   {
-    "page": "/hca-bio-networks/lung",
-    "views": 561,
-    "change": -0.25322802502551367
+    "page": "/hca-bio-networks/gut/atlases/gut-v1-0",
+    "views": 507,
+    "change": 0.23561320754716975
   },
   {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0",
-    "views": 557,
-    "change": 0.03461086000866809
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system",
-    "views": 538,
-    "change": -0.10388096163455662
-  },
-  {
-    "page": "/hca-bio-networks/eye",
-    "views": 523,
-    "change": -0.08309957924263667
-  },
-  {
-    "page": "/hca-bio-networks",
-    "views": 342,
-    "change": -0.3119173764335055
-  },
-  {
-    "page": "/hca-bio-networks/immune",
-    "views": 312,
-    "change": -0.190521490962553
-  },
-  {
-    "page": "/guides",
-    "views": 278,
-    "change": -0.1236734264999475
+    "page": "/metadata/design-principles/structure",
+    "views": 414,
+    "change": 9.96923076923077
   },
   {
     "page": "/hca-bio-networks/gut",
-    "views": 257,
-    "change": -0.07885304659498205
+    "views": 340,
+    "change": 0.1333333333333333
   },
   {
-    "page": "/search",
-    "views": 252,
-    "change": -0.02840251895643231
+    "page": "/hca-bio-networks/lung",
+    "views": 317,
+    "change": -0.20105691056910568
   },
   {
-    "page": "/hca-bio-networks/organoid",
-    "views": 233,
-    "change": -0.2251413368806119
+    "page": "/hca-bio-networks/nervous-system",
+    "views": 314,
+    "change": -0.17438507209499576
   },
   {
-    "page": "/hca-bio-networks/adipose",
-    "views": 229,
-    "change": -0.21967287596547014
-  },
-  {
-    "page": "/hca-bio-networks/heart",
-    "views": 216,
-    "change": -0.16387096774193544
-  },
-  {
-    "page": "/hca-bio-networks/liver",
-    "views": 178,
-    "change": -0.1950557732891166
-  },
-  {
-    "page": "/hca-bio-networks/skin",
-    "views": 161,
-    "change": -0.07806833365146015
-  },
-  {
-    "page": "/dcp-updates",
-    "views": 146,
-    "change": 0.03131622321638816
-  },
-  {
-    "page": "/metadata",
-    "views": 141,
-    "change": -0.1418137553256239
-  },
-  {
-    "page": "/hca-bio-networks/kidney",
-    "views": 139,
-    "change": -0.12080961416824787
-  },
-  {
-    "page": "/hca-bio-networks/lung/atlases/lung-v1-0/datasets",
-    "views": 137,
-    "change": -0.18662180882643975
+    "page": "/hca-bio-networks/eye/atlases/retina-v1-0",
+    "views": 241,
+    "change": -0.3514756944444445
   },
   {
     "page": "/hca-bio-networks/breast",
-    "views": 129,
-    "change": -0.2569124423963134
+    "views": 226,
+    "change": -0.1747938751472321
   },
   {
-    "page": "/apis",
-    "views": 127,
-    "change": 0.1486282785649684
+    "page": "/hca-bio-networks",
+    "views": 223,
+    "change": -0.1681107099879663
   },
   {
-    "page": "/contribute",
-    "views": 120,
-    "change": -0.1821899136756019
+    "page": "/hca-bio-networks/immune",
+    "views": 190,
+    "change": 0.012027491408934665
   },
   {
-    "page": "/hca-bio-networks/reproduction",
-    "views": 113,
-    "change": -0.01482127288578905
+    "page": "/hca-bio-networks/organoid",
+    "views": 179,
+    "change": -0.11499202551834131
   },
   {
-    "page": "/guides/consumer-vignettes/matrices",
-    "views": 109,
-    "change": -0.004869141813755307
+    "page": "/hca-bio-networks/eye",
+    "views": 178,
+    "change": -0.24307270233196154
   },
   {
-    "page": "/metadata/tier-2",
-    "views": 102,
-    "change": 3.935483870967742
+    "page": "/hca-bio-networks/breast/atlases/breast-v1-0",
+    "views": 164,
+    "change": -0.0888888888888889
   },
   {
-    "page": "/metadata/tier-1",
-    "views": 100,
-    "change": -0.5950870562828992
+    "page": "/hca-bio-networks/heart",
+    "views": 159,
+    "change": -0.03918128654970754
   },
   {
-    "page": "/hca-bio-networks/pancreas",
-    "views": 99,
-    "change": -0.27965073975260735
+    "page": "/hca-bio-networks/adipose",
+    "views": 153,
+    "change": -0.09657142857142853
   },
   {
-    "page": "/hca-bio-networks/development",
-    "views": 92,
-    "change": -0.23904052936311004
+    "page": "/guides",
+    "views": 151,
+    "change": -0.15657657657657653
   },
   {
-    "page": "/hca-bio-networks/musculoskeletal",
-    "views": 92,
-    "change": -0.12713472485768507
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0",
-    "views": 88,
-    "change": -0.23278116826503925
-  },
-  {
-    "page": "/metadata/cell-annotation",
-    "views": 86,
-    "change": -0.18406072106261862
-  },
-  {
-    "page": "/privacy",
-    "views": 85,
-    "change": 0.04124132298897498
+    "page": "/search",
+    "views": 145,
+    "change": -0.31582952815829524
   },
   {
     "page": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0",
+    "views": 126,
+    "change": 0.10338983050847461
+  },
+  {
+    "page": "/metadata",
+    "views": 112,
+    "change": -0.1962962962962962
+  },
+  {
+    "page": "/hca-bio-networks/liver",
+    "views": 103,
+    "change": -0.23429256594724224
+  },
+  {
+    "page": "/contribute",
+    "views": 97,
+    "change": -0.16472222222222221
+  },
+  {
+    "page": "/metadata/tier-1",
+    "views": 97,
+    "change": -0.34057017543859647
+  },
+  {
+    "page": "/hca-bio-networks/gut/atlases/gut-v1-0/source-datasets",
+    "views": 95,
+    "change": 0.9633333333333332
+  },
+  {
+    "page": "/hca-bio-networks/kidney",
+    "views": 91,
+    "change": -0.05966666666666676
+  },
+  {
+    "page": "/datasets",
+    "views": 84,
+    "change": 7.68
+  },
+  {
+    "page": "/hca-bio-networks/lung/atlases/lung-v1-0/datasets",
     "views": 78,
-    "change": -0.006791171477079749
+    "change": 0.07466666666666666
   },
   {
-    "page": "/apis/api-documentation/data-browser-api",
-    "views": 65,
-    "change": 0.06615636960087468
+    "page": "/dcp-updates",
+    "views": 77,
+    "change": -0.17972508591065295
   },
   {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/datasets",
-    "views": 60,
-    "change": 0.03686635944700467
-  },
-  {
-    "page": "/hca-bio-networks/genetic-diversity",
-    "views": 58,
-    "change": 0.1225806451612903
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/datasets",
-    "views": 55,
-    "change": -0.25034075420263513
-  },
-  {
-    "page": "/guides/quick-start-guide",
-    "views": 54,
-    "change": 0.08870967741935476
-  },
-  {
-    "page": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
-    "views": 54,
-    "change": 0.18768328445747806
-  },
-  {
-    "page": "/hca-bio-networks/oral-and-craniofacial",
-    "views": 52,
-    "change": 0.006451612903225934
-  },
-  {
-    "page": "/guides/accessing-atlases",
-    "views": 51,
-    "change": 0.4101382488479264
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/publications",
-    "views": 48,
-    "change": -0.07096774193548383
-  },
-  {
-    "page": "/guides/requesting-access-to-controlled-access-data",
-    "views": 36,
-    "change": 0.29032258064516125
+    "page": "/hca-bio-networks/reproduction",
+    "views": 77,
+    "change": 0.10509259259259274
   },
   {
     "page": "/about",
-    "views": 35,
-    "change": -0.10865874363327677
+    "views": 70,
+    "change": 1.583333333333333
+  },
+  {
+    "page": "/guides/consumer-vignettes/matrices",
+    "views": 69,
+    "change": -0.10875000000000001
+  },
+  {
+    "page": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0",
+    "views": 65,
+    "change": -0.05399061032863839
+  },
+  {
+    "page": "/hca-bio-networks/pancreas",
+    "views": 65,
+    "change": 0.033333333333333215
+  },
+  {
+    "page": "/hca-bio-networks/development",
+    "views": 64,
+    "change": 0.017435897435897463
+  },
+  {
+    "page": "/hca-bio-networks/skin",
+    "views": 63,
+    "change": -0.4339130434782609
+  },
+  {
+    "page": "/apis",
+    "views": 63,
+    "change": -0.04264705882352948
+  },
+  {
+    "page": "/privacy",
+    "views": 59,
+    "change": 0.0886904761904761
+  },
+  {
+    "page": "/metadata/cell-annotation",
+    "views": 56,
+    "change": 0.4113821138211382
+  },
+  {
+    "page": "/hca-bio-networks/musculoskeletal",
+    "views": 50,
+    "change": -0.33760683760683763
+  },
+  {
+    "page": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0",
+    "views": 49,
+    "change": -0.22102564102564104
   },
   {
     "page": "/help",
-    "views": 31,
-    "change": -0.032258064516129004
-  },
-  {
-    "page": "/hca-bio-networks/oral",
-    "views": 24,
-    "change": 1.32258064516129
-  },
-  {
-    "page": "/contact",
-    "views": 24,
-    "change": 4.806451612903225
-  },
-  {
-    "page": "/about/hca",
-    "views": 23,
-    "change": 0.5898617511520736
+    "views": 48,
+    "change": -0.18688524590163935
   },
   {
     "page": "/about/data-use-agreement",
+    "views": 41,
+    "change": -0.11736111111111114
+  },
+  {
+    "page": "/metadata/tier-2",
+    "views": 39,
+    "change": 1.8785714285714286
+  },
+  {
+    "page": "/hca-bio-networks/genetic-diversity",
+    "views": 34,
+    "change": -0.024074074074074026
+  },
+  {
+    "page": "/guides/quick-start-guide",
+    "views": 34,
+    "change": -0.2829931972789116
+  },
+  {
+    "page": "/hca-bio-networks/breast/atlases/breast-v1-0/source-datasets",
+    "views": 34,
+    "change": -0.1829457364341085
+  },
+  {
+    "page": "/apis/api-documentation/data-browser-api",
+    "views": 33,
+    "change": -0.3566037735849057
+  },
+  {
+    "page": "/hca-bio-networks/nervous-system/publications",
+    "views": 28,
+    "change": -0.0022988505747126853
+  },
+  {
+    "page": "/hca-bio-networks/oral-and-craniofacial",
+    "views": 26,
+    "change": -0.27387387387387385
+  },
+  {
+    "page": "/guides/requesting-access-to-controlled-access-data",
+    "views": 24,
+    "change": -0.34736842105263155
+  },
+  {
+    "page": "/guides/accessing-atlases",
+    "views": 23,
+    "change": -0.2572916666666667
+  },
+  {
+    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/datasets",
+    "views": 23,
+    "change": -0.3009803921568628
+  },
+  {
+    "page": "/about/hca",
     "views": 22,
-    "change": 0.06451612903225801
+    "change": -0.2895833333333333
   },
   {
-    "page": "/guides/consumer-vignettes/export-to-terra",
-    "views": 13,
-    "change": -0.30107526881720437
+    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/datasets",
+    "views": 21,
+    "change": -0.44358974358974357
   },
   {
-    "page": "/hca-bio-networks/adipose/datasets",
-    "views": 13,
-    "change": 0.7972350230414746
+    "page": "/contribute/submitting-hca-data-to-cellxgene-discover",
+    "views": 20,
+    "change": 0.8787878787878789
+  },
+  {
+    "page": "/hca-bio-networks/immune/datasets",
+    "views": 17,
+    "change": 1.9277777777777776
   },
   {
     "page": "/analyze/visualization/anatomogram",
-    "views": 13,
-    "change": -0.45301542776998593
+    "views": 17,
+    "change": 0.25476190476190474
+  },
+  {
+    "page": "/contact",
+    "views": 15,
+    "change": 0.2916666666666665
+  },
+  {
+    "page": "/contribute/submitting-cell-annotation-metadata-to-cap",
+    "views": 12,
+    "change": 0.37777777777777777
   },
   {
     "page": "/hca-bio-networks/genetic-diversity/datasets",
     "views": 12,
-    "change": 0.055718475073313734
-  },
-  {
-    "page": "/metadata/dictionary/ontology/contributor_role_ontology",
-    "views": 11,
-    "change": 9.64516129032258
-  },
-  {
-    "page": "/analyze/portals/asap",
-    "views": 10,
-    "change": 2.225806451612903
-  },
-  {
-    "page": "/metadata/dictionary/project/funder",
-    "views": 10,
-    "change": 8.677419354838708
-  },
-  {
-    "page": "/guides/accessing-metadata-via-tdr",
-    "views": 9,
-    "change": -0.4193548387096774
-  },
-  {
-    "page": "/metadata/dictionary/ontology/process_type_ontology",
-    "views": 9,
-    "change": 3.354838709677419
-  },
-  {
-    "page": "/contribute/submitting-fastqs-and-tier-2-metadata-to-the-hca-data-repository",
-    "views": 9,
-    "change": 0.08870967741935476
-  },
-  {
-    "page": "/contribute/submitting-hca-data-to-cellxgene-discover",
-    "views": 9,
-    "change": -0.12903225806451613
-  },
-  {
-    "page": "/contribute/submitting-cell-annotation-metadata-to-cap",
-    "views": 7,
-    "change": 0.12903225806451601
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0/datasets",
-    "views": 7,
-    "change": 0.12903225806451601
-  },
-  {
-    "page": "/hca-bio-networks/gut/datasets",
-    "views": 6,
-    "change": 0.16129032258064502
+    "change": -0.0461538461538461
   },
   {
     "page": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0/datasets",
-    "views": 5,
-    "change": -0.4623655913978495
+    "views": 11,
+    "change": -0.05277777777777781
   },
   {
-    "page": "/hca-bio-networks/organoid/atlases",
+    "page": "/metadata/dictionary/protocol/differentiation_protocol/",
+    "views": 11,
+    "change": -0.05277777777777781
+  },
+  {
+    "page": "/pipelines/smart-seq2-workflow/",
+    "views": 11,
+    "change": 1.8416666666666668
+  },
+  {
+    "page": "/stats",
+    "views": 11,
+    "change": null
+  },
+  {
+    "page": "/metadata/dictionary/protocol/sequencing_protocol/",
+    "views": 10,
+    "change": 0.14814814814814814
+  },
+  {
+    "page": "/metadata/dictionary/protocol/protocol/",
+    "views": 8,
+    "change": -0.17333333333333334
+  },
+  {
+    "page": "/metadata/overview/modules/",
+    "views": 8,
+    "change": -0.24848484848484842
+  },
+  {
+    "page": "/hca-bio-networks/oral",
+    "views": 8,
+    "change": 0.6533333333333333
+  },
+  {
+    "page": "/guides/accessing-metadata-via-tdr",
+    "views": 7,
+    "change": 0.2055555555555555
+  },
+  {
+    "page": "/metadata/dictionary/ontology/biological_macromolecule_ontology/",
+    "views": 7,
+    "change": -0.3424242424242424
+  },
+  {
+    "page": "/projects",
+    "views": 6,
+    "change": -0.6125
+  },
+  {
+    "page": "/hca-bio-networks/liver/datasets",
+    "views": 6,
+    "change": -0.4833333333333334
+  },
+  {
+    "page": "/analyze/methods/omnibrowser",
+    "views": 5,
+    "change": 0.7222222222222221
+  },
+  {
+    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0).All",
+    "views": 5,
+    "change": null
+  },
+  {
+    "page": "/about/ZGF0YS11c2",
+    "views": 4,
+    "change": 0.033333333333333215
+  },
+  {
+    "page": "/about/attributions",
+    "views": 4,
+    "change": -0.17333333333333334
+  },
+  {
+    "page": "/contribute/analysis-tools-registry/",
+    "views": 4,
+    "change": 0.033333333333333215
+  },
+  {
+    "page": "/datasets/",
     "views": 4,
     "change": null
   },
   {
-    "page": "/hca-bio-networks/kidney/datasets",
-    "views": 3,
-    "change": 0.4516129032258063
+    "page": "/images/hcaOrg.png",
+    "views": 4,
+    "change": -0.6242424242424243
   },
   {
-    "page": "/about/attributions",
-    "views": 3,
-    "change": -0.4193548387096775
+    "page": "/images/hcaPortal.png",
+    "views": 4,
+    "change": -0.7047619047619047
   },
   {
-    "page": "/hca-bio-networks/skin/datasets",
-    "views": 3,
-    "change": -0.5852534562211982
+    "page": "/metadata/dictionary/file/analysis_file/",
+    "views": 4,
+    "change": -0.3111111111111111
   },
   {
-    "page": "/analyze/portals/ucsc-cell-browser",
-    "views": 2,
-    "change": 0.9354838709677418
+    "page": "/metadata/dictionary/project/project/",
+    "views": 4,
+    "change": 0.033333333333333215
   },
   {
-    "page": "/api/v1/projects",
-    "views": 2,
-    "change": null
+    "page": "/pipelines/hca-pipelines/data-processing-pipelines/pipeline-best-practices/",
+    "views": 4,
+    "change": -0.17333333333333334
   },
   {
-    "page": "/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/data",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/files",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/immune/datasets",
-    "views": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "page": "/hca-bio-networks/oral/datasets",
-    "views": 2,
-    "change": 0.9354838709677418
-  },
-  {
-    "page": "/hca-bio-networks/organoid/atlases/organoid-neural-v1-0[reference:0",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/metadata/dictionary/ontology/species_ontology",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/_next",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/_next/static/chunks/pages",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/_next/static/chunks/pages/hca-bio-networks/[network]",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/_next/static/chunks/pages/hca-bio-networks/[network]/atlases/[atlas]",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/contact/join-the-discussion",
-    "views": 2,
-    "change": -0.5161290322580645
-  },
-  {
-    "page": "/hca-bio-networks/about",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/heart/datasets",
-    "views": 2,
-    "change": -0.6774193548387097
-  },
-  {
-    "page": "/hca-bio-networks/musculoskeletal/datasets",
-    "views": 2,
-    "change": null
+    "page": "/guides/consumer-vignettes/export-to-terra",
+    "views": 4,
+    "change": 0.033333333333333215
   },
   {
     "page": "/hca-bio-networks/organoid/atlases/organoid-endoderm-v1-0/datasets",
-    "views": 2,
-    "change": -0.032258064516129115
-  },
-  {
-    "page": "/\uff09\u3092\u7d39\u4ecb\u3059\u308b\uff08\u56f31\uff09\uff0e\u3053\u306e\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u306b\u306f\uff0c",
-    "views": 2,
-    "change": null
-  },
-  {
-    "page": "/activities",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze/",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze/methods",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze/methods/infer",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze/portals/cellxgene",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/analyze/portals/single-cell-portal",
-    "views": 1,
-    "change": -0.6774193548387097
-  },
-  {
-    "page": "/analyze/visualization/",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v1/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v1/datasets",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v1/export",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v1/files",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v2/bio_networks/eye/atlases/retina-v1-0",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v2/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v2/datasets/f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v2/datasets/f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb/cell-types",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/api/v2/projects",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/apis/api-documentation/data-browser-api/v1/swagger.json",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/contribute/contributing-expect-prepare",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/dataset/00f3498a-4647-4b2d-8f51-e1e0a65d7a75",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/dataset/a25bda0f-5a62-4c5d-9e1d-6f5af4d8ca8e",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/datasets/e404d417-56e4-40a5-b3c6-69e9f92d8cbd",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/datasets/f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/experiments/5b2fdbdec0b8e50943d3a41",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/experiments/e404d417-56e4-40a5-b3c6-69e9f92d8cbd",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/guides/",
-    "views": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "page": "/hca-bio-networks/atlas 3d",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/download",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/matrix",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/source-datasets",
-    "views": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/table",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/liver/datasets",
-    "views": 1,
-    "change": -0.7580645161290323
-  },
-  {
-    "page": "/hca-bio-networks/lung/atlases/lung-v1-0/extended-datasets",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/lung/atlases/lung-v1-0/study",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/lung/studies",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/experiments",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/experiments/M1C",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/datasets",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/nervous-systemvous",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-bio-networks/nervous-systemvous System Network - Overview - HCA Data Portal",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/hca-biological-networks/lung/atlases/lung-v1-0",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/lung",
-    "views": 1,
-    "change": -0.5161290322580645
-  },
-  {
-    "page": "/metadata/structure",
-    "views": 1,
-    "change": -0.032258064516129115
-  },
-  {
-    "page": "/papers/5f6308e8a0d9e972c48e4e6b",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/project-assets/project-matrices/8185730f-4113-40d3-9cc3-929271784c2b.csv.zip",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/project-assets/project-matrices/e404d417-56e4-40a5-b3c6-69e9f92d8cbd.csv.zip",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/project/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e/files",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/project/e404d417-56e4-40a5-b3c6-69e9f92d8cbd/files",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/projects",
-    "views": 1,
-    "change": -0.6774193548387097
-  },
-  {
-    "page": "/projects/4bcc16b5-7a47-45bb-b9c0-be9d5336df2d",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/projects/8185730f-4113-40d3-9cc3-929271784c2b/matrices",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/projects/PRJNA647617",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/repository/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/search/collections",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/\uff09",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/\uff09\u6216\u76f8\u5173\u7814\u7a76\u8bba\u6587\u83b7\u53d6\u3002",
-    "views": 1,
-    "change": null
-  },
-  {
-    "page": "/.../brain-v1-0",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/about/",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/api/hca-bio-networks/eye/atlases/retina-v1-0",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/apis/api-documentation/data-browser-api/",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/collections/liver/",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/contact/",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/contribute/analysis-tools-registry/registry-standards",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/datasets",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/datasets/barbry-leroy-2023",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/datasets/schiller-2021",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/development/datasets",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/eye/atlases/retina-v1-0/data-files",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/eye/datasets",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/eye/datasets.",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/lung/atlases",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/lung/atlases/lung-v1.0",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/dissections",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/dissections/m1c",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/brain-v1-0/dissections/primary-motor-cortex",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/nervous-system/atlases/cortex-v1-0/dissections/primary-motor-cortex-m1",
-    "views": 0,
-    "change": -1.0
-  },
-  {
-    "page": "/hca-bio-networks/oral-and-craniofacial/datasets",
-    "views": 0,
-    "change": -1.0
+    "views": 4,
+    "change": -0.17333333333333334
   },
   {
     "page": "/hca-bio-networks/pancreas/datasets",
-    "views": 0,
-    "change": -1.0
+    "views": 4,
+    "change": null
   },
   {
-    "page": "/hca-bio-networks/reproduction/datasets",
-    "views": 0,
-    "change": -1.0
+    "page": "/ data site",
+    "views": 3,
+    "change": -0.4833333333333334
   },
   {
-    "page": "/hca-bionetworks/lung",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze",
+    "views": 3,
+    "change": 0.033333333333333215
   },
   {
-    "page": "/metadata/",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/methods/stream/",
+    "views": 3,
+    "change": 0.033333333333333215
   },
   {
-    "page": "/metadata/dictionary/biomaterial/biomaterial_core",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/cellxgene/",
+    "views": 3,
+    "change": 0.55
   },
   {
-    "page": "/metadata/dictionary/protocol/imaging_protocol",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/cytoscape/",
+    "views": 3,
+    "change": -0.4833333333333334
   },
   {
-    "page": "/metadata/dictionary/protocol/imaging_protocol/",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/dnastack/",
+    "views": 3,
+    "change": -0.22499999999999998
   },
   {
-    "page": "/metadata/dictionary/protocol/library_preparation_protocol",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/genepattern-notebook-environment/",
+    "views": 3,
+    "change": -0.4833333333333334
   },
   {
-    "page": "/pipelines/optimus-workflow",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/granatum-x",
+    "views": 3,
+    "change": -0.6125
   },
   {
-    "page": "/projects/6936da41-3692-46bb-bca1-cd0f507991e9",
-    "views": 0,
-    "change": -1.0
+    "page": "/analyze/portals/hca-galaxy-instance",
+    "views": 3,
+    "change": null
   },
   {
-    "page": "/projects/export",
-    "views": 0,
-    "change": -1.0
+    "page": "/contribute/contributing-vignettes",
+    "views": 3,
+    "change": -0.22499999999999998
   },
   {
-    "page": "/terms",
-    "views": 0,
-    "change": -1.0
+    "page": "/contribute/submitting-fastqs-and-tier-2-metadata-to-the-hca-data-repository",
+    "views": 3,
+    "change": -0.38
+  },
+  {
+    "page": "/feedback",
+    "views": 3,
+    "change": null
+  },
+  {
+    "page": "/guides/consumer-vignettes/",
+    "views": 3,
+    "change": 0.55
   }
 ]
