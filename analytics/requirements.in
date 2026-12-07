@@ -1,2 +1,0 @@
-analytics @ git+https://github.com/DataBiosphere/data-browser.git@analytics-6.1.2#subdirectory=analytics/analytics_package
-requests

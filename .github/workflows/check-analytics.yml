@@ -1,4 +1,4 @@
-name: Check analytics requirements
+name: Check analytics
 on:
   pull_request:
     paths:
@@ -16,24 +16,17 @@ jobs:
         working-directory: analytics
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.12"
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           # Off, as in run-checks.yml: a shared CI cache can let one run
           # tamper with a later one.
           enable-cache: false
           version: "0.13.7"
-      # uv keeps the existing pins as preferences, so this fails only when
-      # requirements.in changed without regenerating requirements.txt.
-      - name: Check requirements.txt matches requirements.in
-        run: |
-          uv pip compile requirements.in --python-version 3.12 -o requirements.txt
-          git diff --exit-code requirements.txt
-      - name: Install requirements
-        run: pip install -r requirements.txt
+      # --locked fails if uv.lock doesn't match pyproject.toml. uv gets the
+      # Python version from .python-version.
+      - name: Install from uv.lock
+        run: uv sync --locked
       # The script can't run here (it needs a Google login and GA4
       # credentials), so importing it is as far as CI can check.
       - name: Import generate_static_site
-        run: python -c "import generate_static_site"
+        run: uv run --no-sync python -c "import generate_static_site"

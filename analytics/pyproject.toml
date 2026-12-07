@@ -1,0 +1,13 @@
+# Scripts that build the static analytics site, not a Python package.
+[project]
+name = "data-portal-analytics"
+version = "0.0.0"
+description = "Environment for generating the static analytics site."
+requires-python = ">=3.12"
+dependencies = ["analytics", "requests"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+analytics = { git = "https://github.com/DataBiosphere/data-browser.git", tag = "analytics-6.1.2", subdirectory = "analytics/analytics_package" }
