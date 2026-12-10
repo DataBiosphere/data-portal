@@ -82,7 +82,7 @@
     "eslint-plugin-react-hooks": "^7",
     "eslint-plugin-sonarjs": "^4.2.3",
     "eslint-plugin-sort-destructure-keys": "^3",
-    "got": "^14.4.5",
+    "got": "^16.2.0",
     "html-entities": "^2.6.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
