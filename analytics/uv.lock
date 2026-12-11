@@ -18,8 +18,8 @@ resolution-markers = [
 
 [[package]]
 name = "analytics"
-version = "6.1.2"
-source = { git = "https://github.com/DataBiosphere/data-browser.git?subdirectory=analytics%2Fanalytics_package&tag=analytics-6.1.2#d856d832ce337db63311f0757022ea6bbcaae31a" }
+version = "6.1.3"
+source = { git = "https://github.com/DataBiosphere/data-browser.git?subdirectory=analytics%2Fanalytics_package&tag=analytics-6.1.3#0f0a11c2dd15165db55f74861d3e4e373bbd4b7e" }
 dependencies = [
     { name = "google-api-python-client" },
     { name = "google-auth-oauthlib" },
@@ -336,7 +336,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "analytics", git = "https://github.com/DataBiosphere/data-browser.git?subdirectory=analytics%2Fanalytics_package&tag=analytics-6.1.2" },
+    { name = "analytics", git = "https://github.com/DataBiosphere/data-browser.git?subdirectory=analytics%2Fanalytics_package&tag=analytics-6.1.3" },
     { name = "requests" },
 ]
 
