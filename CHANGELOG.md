@@ -1,5 +1,43 @@
 # Changelog
 
+## [2.17.2](https://github.com/DataBiosphere/data-portal/compare/v2.17.1...v2.17.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* clear the `glob` alert with scoped overrides on jest 30 ([#3477](https://github.com/DataBiosphere/data-portal/issues/3477)) ([#3504](https://github.com/DataBiosphere/data-portal/issues/3504)) ([fa50eb4](https://github.com/DataBiosphere/data-portal/commit/fa50eb414ca1c873e9436161aa02baa2af29830c))
+* move the analytics report to `analytics-6.1.2` to fix its downloads chart ([#3489](https://github.com/DataBiosphere/data-portal/issues/3489)) ([#3491](https://github.com/DataBiosphere/data-portal/issues/3491)) ([533155a](https://github.com/DataBiosphere/data-portal/commit/533155ac47161e0822510389bac029381cce9e9c))
+* move the analytics report to `analytics-6.1.3` to list each outbound link once ([#3505](https://github.com/DataBiosphere/data-portal/issues/3505)) ([#3506](https://github.com/DataBiosphere/data-portal/issues/3506)) ([d97db99](https://github.com/DataBiosphere/data-portal/commit/d97db999024b7b675f7fadcf06ef79e2539ef541))
+* override `minimatch` 10 to 11.0.1 or later for GHSA-g3hv-75wg-m249 ([#3330](https://github.com/DataBiosphere/data-portal/issues/3330)) ([f1262f1](https://github.com/DataBiosphere/data-portal/commit/f1262f19c7cd73d7185203acd0d55ff46f8f5c33))
+
+
+### Chores
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#3475](https://github.com/DataBiosphere/data-portal/issues/3475)) ([598a48a](https://github.com/DataBiosphere/data-portal/commit/598a48ae05372ca0ad4078511abcbf7573c97c6e))
+* **deps-dev:** bump diff-cover from 11.0.1 to 11.0.4 ([#3344](https://github.com/DataBiosphere/data-portal/issues/3344)) ([dafc5f5](https://github.com/DataBiosphere/data-portal/commit/dafc5f5ae3b9b9b203a8d9dffcc0d4dc03773086))
+* **deps:** bump @tanstack/react-query from 5.108.3 to 5.108.4 ([#3465](https://github.com/DataBiosphere/data-portal/issues/3465)) ([e1e0568](https://github.com/DataBiosphere/data-portal/commit/e1e056857488e47ecf16b64c022a53fe0bccd34d))
+* **deps:** bump actions/checkout from 7.0.0 to 7.0.1 ([#3340](https://github.com/DataBiosphere/data-portal/issues/3340)) ([de2a8da](https://github.com/DataBiosphere/data-portal/commit/de2a8da0cae8589b2f9c49f6811dd4949a23009d))
+* **deps:** bump actions/deploy-pages from 5.0.0 to 5.0.1 ([#3342](https://github.com/DataBiosphere/data-portal/issues/3342)) ([9d10fdf](https://github.com/DataBiosphere/data-portal/commit/9d10fdf7b98e1392894e4cf801b08f4801710044))
+* **deps:** bump actions/setup-node from 7.0.0 to 7.1.0 ([#3341](https://github.com/DataBiosphere/data-portal/issues/3341)) ([29b6e35](https://github.com/DataBiosphere/data-portal/commit/29b6e357a10ffe7f1320ecfd50a8e9f18802d108))
+* **deps:** bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ([#3339](https://github.com/DataBiosphere/data-portal/issues/3339)) ([940997d](https://github.com/DataBiosphere/data-portal/commit/940997de2d4b082fc840d0b71aa997e42cd7db75))
+* move the analytics report to `analytics-6.1.0` and November 2026 ([#3476](https://github.com/DataBiosphere/data-portal/issues/3476)) ([#3488](https://github.com/DataBiosphere/data-portal/issues/3488)) ([da2971d](https://github.com/DataBiosphere/data-portal/commit/da2971d6c456aab9a60bee5601016af3d92374fe))
+* override `minimatch` 10 to 11.0.1 or later for GHSA-g3hv-75wg-m249 ([#3330](https://github.com/DataBiosphere/data-portal/issues/3330)) ([#3472](https://github.com/DataBiosphere/data-portal/issues/3472)) ([f1262f1](https://github.com/DataBiosphere/data-portal/commit/f1262f19c7cd73d7185203acd0d55ff46f8f5c33))
+* raise the `react` and `@types/react` ranges to match `react-dom` 19.3 ([#3460](https://github.com/DataBiosphere/data-portal/issues/3460)) ([#3487](https://github.com/DataBiosphere/data-portal/issues/3487)) ([c64d16a](https://github.com/DataBiosphere/data-portal/commit/c64d16a71f476e6f734e6954e3629252b294328e))
+* replace `esrun` with `tsx` ([#3455](https://github.com/DataBiosphere/data-portal/issues/3455)) ([#3482](https://github.com/DataBiosphere/data-portal/issues/3482)) ([3ee39be](https://github.com/DataBiosphere/data-portal/commit/3ee39be873d84e41d122ff2adf711c64d35372e1))
+* upgrade findable-ui to v64 ([#3473](https://github.com/DataBiosphere/data-portal/issues/3473)) ([#3485](https://github.com/DataBiosphere/data-portal/issues/3485)) ([6a13612](https://github.com/DataBiosphere/data-portal/commit/6a13612affc91359cefca60725cb0edac26bc508))
+
+
+### Build System
+
+* make analytics a uv project ([#3481](https://github.com/DataBiosphere/data-portal/issues/3481)) ([#3484](https://github.com/DataBiosphere/data-portal/issues/3484)) ([e5e03ef](https://github.com/DataBiosphere/data-portal/commit/e5e03ef8502dd7d8381e8248d8ea39aa7f45acfd))
+* re-lock the analytics requirements from `requirements.in` and check the install in CI ([#3478](https://github.com/DataBiosphere/data-portal/issues/3478)) ([f8c0c18](https://github.com/DataBiosphere/data-portal/commit/f8c0c1885db736325ecf9a1ce2e088970e5589f1))
+
+
+### Continuous Integration
+
+* stop setting a default assignee on Dependabot pull requests ([#3461](https://github.com/DataBiosphere/data-portal/issues/3461)) ([2093d01](https://github.com/DataBiosphere/data-portal/commit/2093d015bd1af2e2637ef1ff6616d2511b90a51c))
+* stop setting a default assignee on Dependabot pull requests ([#3462](https://github.com/DataBiosphere/data-portal/issues/3462)) ([2093d01](https://github.com/DataBiosphere/data-portal/commit/2093d015bd1af2e2637ef1ff6616d2511b90a51c))
+
 ## [2.17.1](https://github.com/DataBiosphere/data-portal/compare/v2.17.0...v2.17.1) (2026-11-30)
 
 
