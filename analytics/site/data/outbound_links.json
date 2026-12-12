@@ -12,7 +12,7 @@
   {
     "link": "https://cellxgene.cziscience.com/e/b165f033-9dec-468a-9248-802fc6902a74.cxg/",
     "clicks": 84,
-    "change": 4.425
+    "change": 4.105882352941176
   },
   {
     "link": "https://celltype.info/project/1070/dataset/3544",
@@ -65,14 +65,14 @@
     "change": 0.033333333333333215
   },
   {
+    "link": "https://cellxgene.cziscience.com/e/f7d003d4-40d5-4de8-858c-a9a8b48fcc67.cxg/",
+    "clicks": 23,
+    "change": 4.941666666666666
+  },
+  {
     "link": "https://doi.org/10.1038/s41591-023-02327-2",
     "clicks": 23,
     "change": -0.04933333333333345
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/f7d003d4-40d5-4de8-858c-a9a8b48fcc67.cxg/",
-    "clicks": 23,
-    "change": 6.922222222222222
   },
   {
     "link": "https://cellxgene.cziscience.com/e/d7f5d8d0-6150-48d7-b094-c34286ad11a1.cxg/",
@@ -80,19 +80,19 @@
     "change": -0.30000000000000004
   },
   {
-    "link": "https://doi.org/10.1038/s41586-024-08172-8",
-    "clicks": 18,
-    "change": 5.2
-  },
-  {
     "link": "https://cellxgene.cziscience.com/e/52f18bc3-52d9-487b-bf8f-f0b7aa684b09.cxg/",
     "clicks": 18,
     "change": null
   },
   {
-    "link": "https://doi.org/10.1126/science.add7046",
+    "link": "https://doi.org/10.1038/s41586-024-08172-8",
+    "clicks": 18,
+    "change": 5.2
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/700aed19-c16e-4ba8-9191-07da098a8626.cxg/",
     "clicks": 17,
-    "change": -0.4833333333333334
+    "change": 3.3916666666666666
   },
   {
     "link": "https://datasets.cellxgene.cziscience.com/5f863718-02a6-46cb-83e7-52be988b915b.h5ad",
@@ -100,14 +100,14 @@
     "change": -0.024074074074074026
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/700aed19-c16e-4ba8-9191-07da098a8626.cxg/",
-    "clicks": 17,
-    "change": 4.855555555555555
-  },
-  {
     "link": "https://doi.org/10.1038/s41588-024-01688-9",
     "clicks": 17,
     "change": 0.4638888888888888
+  },
+  {
+    "link": "https://doi.org/10.1126/science.add7046",
+    "clicks": 17,
+    "change": -0.4833333333333334
   },
   {
     "link": "https://cells.ucsc.edu/?ds=retina+hrca+atac",
@@ -116,6 +116,11 @@
   },
   {
     "link": "https://cellxgene.cziscience.com/collections/283d65eb-dd53-496d-adb7-7570c7caa443",
+    "clicks": 15,
+    "change": 0.1071428571428572
+  },
+  {
+    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
     "clicks": 15,
     "change": 0.1071428571428572
   },
@@ -135,19 +140,19 @@
     "change": 0.6238095238095238
   },
   {
-    "link": "https://cellxgene.cziscience.com/e/3a805b8d-c9d8-4c9b-881f-0eefa635974d.cxg/",
-    "clicks": 10,
-    "change": 1.0666666666666664
-  },
-  {
     "link": "https://celltype.info/project/1070/dataset/3547",
     "clicks": 10,
     "change": 2.444444444444444
   },
   {
+    "link": "https://cellxgene.cziscience.com/e/3a805b8d-c9d8-4c9b-881f-0eefa635974d.cxg/",
+    "clicks": 10,
+    "change": 1.0666666666666664
+  },
+  {
     "link": "https://cellxgene.cziscience.com/e/40e79234-65e8-45e9-b555-5c663154a108.cxg/",
     "clicks": 10,
-    "change": 0.7222222222222221
+    "change": 0.47619047619047605
   },
   {
     "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-all-lineages-r1.h5ad",
@@ -155,19 +160,9 @@
     "change": 1.583333333333333
   },
   {
-    "link": "https://www.humancellatlas.org/data-release-policy/",
-    "clicks": 9,
-    "change": -0.07000000000000006
-  },
-  {
     "link": "https://cellxgene.cziscience.com/e/6725ee8e-ef5b-4e68-8901-61bd14a1fe73.cxg/",
     "clicks": 9,
     "change": 0.3285714285714285
-  },
-  {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-epithelial-r1.h5ad",
-    "clicks": 9,
-    "change": 2.1
   },
   {
     "link": "https://docs.google.com/document/d/1CqL_t2CMcZF257rvjObDR_2WejsQ019rgUoX0YPJggM/edit#heading=h.56vfd",
@@ -175,14 +170,14 @@
     "change": 0.16249999999999987
   },
   {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-myeloid-r1.h5ad",
-    "clicks": 8,
-    "change": 0.18095238095238098
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-epithelial-r1.h5ad",
+    "clicks": 9,
+    "change": 2.1
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/937f8304-300e-46ff-a84c-28df40b59d2b.h5ad",
-    "clicks": 8,
-    "change": -0.5137254901960785
+    "link": "https://www.humancellatlas.org/data-release-policy/",
+    "clicks": 9,
+    "change": -0.07000000000000006
   },
   {
     "link": "https://cellxgene.cziscience.com/e/776a1e4a-f141-49bb-9978-d0588a4cee9f.cxg/",
@@ -190,19 +185,14 @@
     "change": 0.033333333333333215
   },
   {
-    "link": "https://www.humancellatlas.org/register",
-    "clicks": 7,
-    "change": -0.44358974358974357
+    "link": "https://datasets.cellxgene.cziscience.com/937f8304-300e-46ff-a84c-28df40b59d2b.h5ad",
+    "clicks": 8,
+    "change": -0.5137254901960785
   },
   {
-    "link": "https://github.com/NoahWex/iHBCAv1_cap",
-    "clicks": 7,
-    "change": 0.8083333333333333
-  },
-  {
-    "link": "https://github.com/linnarsson-lab/adult-human-brain",
-    "clicks": 7,
-    "change": -0.5177777777777778
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-myeloid-r1.h5ad",
+    "clicks": 8,
+    "change": 0.18095238095238098
   },
   {
     "link": "https://celltype.info/project/1070/dataset/3545",
@@ -215,14 +205,29 @@
     "change": -0.1962962962962962
   },
   {
-    "link": "https://creativecommons.org/licenses/by/4.0/",
-    "clicks": 6,
-    "change": 2.1
+    "link": "https://github.com/NoahWex/iHBCAv1_cap",
+    "clicks": 7,
+    "change": 0.8083333333333333
+  },
+  {
+    "link": "https://github.com/linnarsson-lab/adult-human-brain",
+    "clicks": 7,
+    "change": -0.5177777777777778
   },
   {
     "link": "https://www.humancellatlas.org/",
-    "clicks": 5,
-    "change": 0.2916666666666665
+    "clicks": 7,
+    "change": 0.2055555555555555
+  },
+  {
+    "link": "https://www.humancellatlas.org/register",
+    "clicks": 7,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "clicks": 6,
+    "change": 2.1
   },
   {
     "link": "https://cellxgene.cziscience.com/e/547b47fa-d4e4-439e-bace-5b3b0f45fa23.cxg/",
@@ -230,39 +235,14 @@
     "change": 4.166666666666666
   },
   {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 5,
-    "change": -0.261904761904762
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/e5de1555-9551-4f2d-9084-84f1dd8b3fb6.h5ad",
-    "clicks": 5,
-    "change": null
-  },
-  {
     "link": "https://datasets.cellxgene.cziscience.com/a0866f01-2a0e-4984-8a93-e5e829685e75.h5ad",
     "clicks": 5,
     "change": 1.583333333333333
   },
   {
-    "link": "https://github.com/theislab/neural_organoid_atlas",
+    "link": "https://datasets.cellxgene.cziscience.com/e5de1555-9551-4f2d-9084-84f1dd8b3fb6.h5ad",
     "clicks": 5,
-    "change": 0.2916666666666665
-  },
-  {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/ihbca-v1-all-breast-cells-r1",
-    "clicks": 5,
-    "change": 0.2916666666666665
-  },
-  {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 5,
-    "change": 0.2916666666666665
-  },
-  {
-    "link": "https://doi.org/10.1038/s41590-025-02241-4",
-    "clicks": 5,
-    "change": 4.166666666666666
+    "change": null
   },
   {
     "link": "https://doi.org/10.1016/j.jcmgh.2022.02.007",
@@ -275,6 +255,11 @@
     "change": null
   },
   {
+    "link": "https://doi.org/10.1038/s41590-025-02241-4",
+    "clicks": 5,
+    "change": 4.166666666666666
+  },
+  {
     "link": "https://doi.org/10.1126/science.abl4896",
     "clicks": 5,
     "change": null
@@ -285,9 +270,44 @@
     "change": 4.166666666666666
   },
   {
+    "link": "https://github.com/theislab/neural_organoid_atlas",
+    "clicks": 5,
+    "change": 0.2916666666666665
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/ihbca-v1-all-breast-cells-r1",
+    "clicks": 5,
+    "change": 0.2916666666666665
+  },
+  {
+    "link": "https://api.cellxgene.cziscience.com/curation/ui/#/",
+    "clicks": 4,
+    "change": -0.3111111111111111
+  },
+  {
     "link": "https://cellxgene.cziscience.com/collections/4c6eaf5c-6d57-4c76-b1e9-60df8c655f1e",
     "clicks": 4,
     "change": -0.4833333333333334
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/7a0a8891-9a22-4549-a55b-c2aca23c3a2a.cxg/",
+    "clicks": 4,
+    "change": -0.17333333333333334
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/c4b03352-af8d-492a-8d6b-40f304e0a122.cxg/",
+    "clicks": 4,
+    "change": -0.17333333333333334
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/127a3c9a-7bcb-4362-a73e-e60fd67f5bae.h5ad",
+    "clicks": 4,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/69264ae8-ebac-49a4-8c2b-8180a3ff2ba8.h5ad",
+    "clicks": 4,
+    "change": 0.37777777777777777
   },
   {
     "link": "https://github.com/HCA-integration/hca-gut-atlas-downstream",
@@ -300,72 +320,7 @@
     "change": 0.37777777777777777
   },
   {
-    "link": "https://datasets.cellxgene.cziscience.com/69264ae8-ebac-49a4-8c2b-8180a3ff2ba8.h5ad",
-    "clicks": 4,
-    "change": 0.37777777777777777
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/127a3c9a-7bcb-4362-a73e-e60fd67f5bae.h5ad",
-    "clicks": 4,
-    "change": 1.0666666666666664
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/7a0a8891-9a22-4549-a55b-c2aca23c3a2a.cxg/",
-    "clicks": 4,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/c4b03352-af8d-492a-8d6b-40f304e0a122.cxg/",
-    "clicks": 4,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/975fd2d3-1982-47a1-9ef7-8cde3345f219.cxg/",
-    "clicks": 3,
-    "change": -0.5571428571428572
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/e404d417-56e4-40a5-b3c6-69e9f92d8cbd.cxg/",
-    "clicks": 3,
-    "change": -0.4833333333333334
-  },
-  {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/source-datasets/hgca-v1-burclaff-2022-r1.h5ad",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/07b1d7c8-5c2e-42f7-9246-26f746cd6013.cxg/",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/3a7f3ab4-a280-4b3b-b2c0-6dd05614a78c.cxg/",
-    "clicks": 3,
-    "change": 2.1
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/c202b243-1aa1-4b16-bc9a-b36241f3b1e3.cxg/",
-    "clicks": 3,
-    "change": -0.22499999999999998
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/b26c5844-47db-4622-8511-4694abf824e7.h5ad",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/5bdc423a-59e6-457d-aa01-debd2c9c564f.cxg/",
-    "clicks": 3,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://github.com/AllenInstitute/human_cross_areal",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/a8d79867-3e4d-4026-b2b1-5d0ddd6cb58e.h5ad",
+    "link": "https://celltype.info/",
     "clicks": 3,
     "change": 0.55
   },
@@ -375,19 +330,34 @@
     "change": 0.55
   },
   {
-    "link": "https://devsystemslab.github.io/HNOCA-tools",
-    "clicks": 3,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
+    "link": "https://cellxgene.cziscience.com/e/07b1d7c8-5c2e-42f7-9246-26f746cd6013.cxg/",
     "clicks": 3,
     "change": null
   },
   {
-    "link": "https://drive.google.com/drive/folders/1ngcIgKBV9OUM1pPO-CDRH6ZIpyiSpamu?usp=sharing",
+    "link": "https://cellxgene.cziscience.com/e/3a7f3ab4-a280-4b3b-b2c0-6dd05614a78c.cxg/",
+    "clicks": 3,
+    "change": 0.55
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/5bdc423a-59e6-457d-aa01-debd2c9c564f.cxg/",
+    "clicks": 3,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/975fd2d3-1982-47a1-9ef7-8cde3345f219.cxg/",
+    "clicks": 3,
+    "change": -0.5571428571428572
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/c202b243-1aa1-4b16-bc9a-b36241f3b1e3.cxg/",
     "clicks": 3,
     "change": -0.38
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/e404d417-56e4-40a5-b3c6-69e9f92d8cbd.cxg/",
+    "clicks": 3,
+    "change": -0.4833333333333334
   },
   {
     "link": "https://datasets.cellxgene.cziscience.com/34e09ab7-5a3f-4865-abe7-114949fe354e.h5ad",
@@ -395,13 +365,38 @@
     "change": null
   },
   {
-    "link": "https://celltype.info/",
-    "clicks": 2,
+    "link": "https://datasets.cellxgene.cziscience.com/a8d79867-3e4d-4026-b2b1-5d0ddd6cb58e.h5ad",
+    "clicks": 3,
+    "change": 0.55
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/b26c5844-47db-4622-8511-4694abf824e7.h5ad",
+    "clicks": 3,
+    "change": null
+  },
+  {
+    "link": "https://devsystemslab.github.io/HNOCA-tools",
+    "clicks": 3,
     "change": 0.033333333333333215
   },
   {
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "clicks": 2,
+    "link": "https://drive.google.com/drive/folders/1ngcIgKBV9OUM1pPO-CDRH6ZIpyiSpamu?usp=sharing",
+    "clicks": 3,
+    "change": -0.38
+  },
+  {
+    "link": "https://github.com/AllenInstitute/human_cross_areal",
+    "clicks": 3,
+    "change": null
+  },
+  {
+    "link": "https://github.com/HumanCellAtlas",
+    "clicks": 3,
+    "change": -0.22499999999999998
+  },
+  {
+    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/source-datasets/hgca-v1-burclaff-2022-r1.h5ad",
+    "clicks": 3,
     "change": null
   },
   {
@@ -410,7 +405,12 @@
     "change": 1.0666666666666664
   },
   {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/source-datasets/ihbca-v1-kumar-2023-r1.h5ad",
+    "link": "https://cellxgene.cziscience.com/collections/d17249d2-0e6e-4500-abb8-e6c93fa1ac6f",
+    "clicks": 2,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/19b21f40-db42-4a71-a0d6-913e83b17784.cxg/",
     "clicks": 2,
     "change": null
   },
@@ -418,6 +418,16 @@
     "link": "https://cellxgene.cziscience.com/e/459dc9de-9ab8-4e4d-ac44-182595b1c18b.cxg/",
     "clicks": 2,
     "change": 0.033333333333333215
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/5346f9c6-755e-4336-94cc-38706ec00c2f.cxg/",
+    "clicks": 2,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/569bce19-14c3-436f-bebf-543e5ea025dc.cxg/",
+    "clicks": 2,
+    "change": -0.5866666666666667
   },
   {
     "link": "https://cellxgene.cziscience.com/e/8c0a3574-b0ad-4e4f-b5d3-d1a743b00d4a.cxg/",
@@ -430,39 +440,34 @@
     "change": -0.3111111111111111
   },
   {
+    "link": "https://cellxgene.cziscience.com/e/a56f1a6b-071c-4780-9832-33ca9b8fb391.cxg/",
+    "clicks": 2,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://cellxgene.cziscience.com/e/a7b4f565-691d-43ea-bf4a-d2d1d52bb4b4.cxg/",
+    "clicks": 2,
+    "change": null
+  },
+  {
+    "link": "https://creativecommons.org/licenses/by/4.0",
+    "clicks": 2,
+    "change": 0.033333333333333215
+  },
+  {
     "link": "https://datasets.cellxgene.cziscience.com/25f1558d-c1f8-49f8-addc-b778d8cbd4aa.h5ad",
     "clicks": 2,
     "change": -0.3111111111111111
   },
   {
-    "link": "https://talk2data.bioturing.com/?tab=studies&version_id=hca&params=N4IgbgpgTgzglgewHYgFwgBYGMCGIC%2B",
-    "clicks": 2,
-    "change": -0.3111111111111111
-  },
-  {
-    "link": "https://github.com/CellDiscoveryNetwork/MetaManager",
+    "link": "https://datasets.cellxgene.cziscience.com/40f7635e-7fcd-4ede-82e9-0d32753a6b82.h5ad",
     "clicks": 2,
     "change": 0.033333333333333215
   },
   {
-    "link": "https://humancellatlas.s3.amazonaws.com/temp/atlases/integrated-objects/hgca-v1-stroma-r1.h5ad",
-    "clicks": 2,
-    "change": 1.0666666666666664
-  },
-  {
-    "link": "https://api.cellxgene.cziscience.com/curation/ui/#/",
-    "clicks": 2,
-    "change": -0.4833333333333334
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/19b21f40-db42-4a71-a0d6-913e83b17784.cxg/",
+    "link": "https://datasets.cellxgene.cziscience.com/5ba729bc-98c1-44b0-811b-b6a88c1e5286.h5ad",
     "clicks": 2,
     "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/a56f1a6b-071c-4780-9832-33ca9b8fb391.cxg/",
-    "clicks": 2,
-    "change": 1.0666666666666664
   },
   {
     "link": "https://datasets.cellxgene.cziscience.com/662fd10e-d3a1-4098-a54d-2d4e1efa6d83.h5ad",
@@ -470,9 +475,19 @@
     "change": null
   },
   {
+    "link": "https://datasets.cellxgene.cziscience.com/88218cdb-ed39-419c-92bb-f5dcdd7242b6.h5ad",
+    "clicks": 2,
+    "change": null
+  },
+  {
     "link": "https://datasets.cellxgene.cziscience.com/8865ca95-6a4c-426a-8452-6a00de40cbfb.h5ad",
     "clicks": 2,
     "change": null
+  },
+  {
+    "link": "https://datasets.cellxgene.cziscience.com/a489d69e-dd99-4663-9cfd-3d7e0e876103.h5ad",
+    "clicks": 2,
+    "change": 1.0666666666666664
   },
   {
     "link": "https://datasets.cellxgene.cziscience.com/b27d9223-0ce9-42de-8e5d-58b8d06d90b9.h5ad",
@@ -483,20 +498,5 @@
     "link": "https://datasets.cellxgene.cziscience.com/c7b341b9-1747-4c93-9788-d0c7ca627101.h5ad",
     "clicks": 2,
     "change": null
-  },
-  {
-    "link": "https://datasets.cellxgene.cziscience.com/d8c637a7-1dba-40e1-90f2-ddfdbe03fd3b.h5ad",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/collections/d17249d2-0e6e-4500-abb8-e6c93fa1ac6f",
-    "clicks": 2,
-    "change": 1.0666666666666664
-  },
-  {
-    "link": "https://cellxgene.cziscience.com/e/5346f9c6-755e-4336-94cc-38706ec00c2f.cxg/",
-    "clicks": 2,
-    "change": 1.0666666666666664
   }
 ]
