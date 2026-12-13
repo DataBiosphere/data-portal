@@ -67,7 +67,7 @@
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
     "@types/mdx": "^2.0.11",
-    "@types/node": "22.13.0",
+    "@types/node": "^26",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@types/react-gtm-module": "^2.0.1",
@@ -95,7 +95,7 @@
     "write-excel-file": "^4.1.1"
   },
   "engines": {
-    "node": "22.13.0"
+    "node": "^26.0.0"
   },
   "overrides": {
     "@jest/reporters@^30": {
