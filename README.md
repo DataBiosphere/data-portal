@@ -4,9 +4,9 @@
 
 ### Requirements
 
-* `Node.js` ([https://nodejs.org/en/](https://nodejs.org/en/)), version 22.12.0. 
+* `Node.js` ([https://nodejs.org/en/](https://nodejs.org/en/)), the version in `.nvmrc`.
 
-* We recommend using `n` ([https://github.com/tj/n](https://github.com/tj/n)) as the Node.js package manger. 
+* We recommend using `n` ([https://github.com/tj/n](https://github.com/tj/n)) as the Node.js package manger. To run a command on the `.nvmrc` version without changing your global Node, use `n exec "$(cat .nvmrc)" <command>`.
 
 * `npm` ([https://www.npmjs.com/](https://www.npmjs.com/)) is bundled with `Node.js` and is required to manage application dependencies.
 
