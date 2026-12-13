@@ -7,13 +7,13 @@ import { MarkdownCell } from "@databiosphere/findable-ui/lib/components/Table/co
 import { RankedCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/RankedCell/rankedCell";
 import { StatusChip } from "@databiosphere/findable-ui/lib/contracts/cc/StatusChip/statusChip";
 import { PALETTE } from "@databiosphere/findable-ui/lib/styles/common/constants/palette";
+import { STACK_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/stack";
 import { SVG_ICON_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/svgIcon";
 import { TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
 import { Tooltip, Typography } from "@mui/material";
 import { CellContext } from "@tanstack/react-table";
 import { JSX } from "react";
 import slugify from "slugify";
-import { STACK_PROPS } from "./constants";
 import {
   StyledGrid,
   StyledKeyboardArrowRightRounded,
@@ -55,7 +55,7 @@ export const FieldCell = ({
           />
         </RankedCell>
       </StyledTypography>
-      <StyledStack {...STACK_PROPS}>
+      <StyledStack direction={STACK_PROPS.DIRECTION.ROW} spacing={2} useFlexGap>
         {/* NAME */}
         {buildLocationName(row).map((name) => (
           <CodeCell
@@ -84,7 +84,7 @@ export const FieldCell = ({
                 >
                   {required.tooltip.title}
                 </Typography>
-                <Typography color={PALETTE.SMOKE_DARK} component="div">
+                <Typography component="div" sx={{ color: PALETTE.SMOKE_DARK }}>
                   {required.tooltip.description}
                 </Typography>
               </>

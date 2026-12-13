@@ -21,6 +21,8 @@ export const StyledGrid = styled("div")`
 `;
 
 export const StyledStack = styled(Stack)`
+  align-items: flex-start;
+  flex-wrap: wrap;
   min-width: 0;
 `;
 

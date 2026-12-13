@@ -1,6 +1,5 @@
-import { Grid } from "@databiosphere/findable-ui/lib/components/common/Grid/grid";
 import { TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
-import { Typography } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import { JSX, ReactNode } from "react";
 
 export interface DialogContentSectionProps {
@@ -13,7 +12,7 @@ export const DialogContentSection = ({
   title,
 }: DialogContentSectionProps): JSX.Element => {
   return (
-    <Grid gridSx={{ gap: 1 }}>
+    <Box sx={{ display: "grid", gap: 1 }}>
       <Typography variant={TYPOGRAPHY_PROPS.VARIANT.BODY_LARGE_500}>
         {title}
       </Typography>
@@ -24,6 +23,6 @@ export const DialogContentSection = ({
       >
         {children}
       </Typography>
-    </Grid>
+    </Box>
   );
 };

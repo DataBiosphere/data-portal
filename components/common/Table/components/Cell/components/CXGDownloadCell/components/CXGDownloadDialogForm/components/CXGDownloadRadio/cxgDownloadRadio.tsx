@@ -1,7 +1,6 @@
 import { CXG_DATASET_FILE_TYPE, DatasetAsset } from "@/types/network";
-import { Grid } from "@databiosphere/findable-ui/lib/components/common/Grid/grid";
 import { TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
-import { Typography } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import { JSX } from "react";
 import { RadioGroup } from "./cxgDownloadRadio.styles";
 
@@ -24,7 +23,7 @@ export const CXGDownloadRadio = ({
   const isH5AD = isDatasetAsset(datasetAssets, CXG_DATASET_FILE_TYPE.H5AD);
   const isRDS = isDatasetAsset(datasetAssets, CXG_DATASET_FILE_TYPE.RDS);
   return (
-    <Grid gridSx={{ gap: isRDS ? 4 : 1 }}>
+    <Box sx={{ display: "grid", gap: isRDS ? 4 : 1 }}>
       <Typography variant={TYPOGRAPHY_PROPS.VARIANT.BODY_LARGE_500}>
         {title}
       </Typography>
@@ -54,7 +53,7 @@ export const CXGDownloadRadio = ({
           {H5AD_FILE_FORMAT}
         </Typography>
       )}
-    </Grid>
+    </Box>
   );
 };
 
