@@ -10,7 +10,7 @@ import { REQUIREMENT_LABEL } from "@/viewModelBuilders/dataDictionaryMapper/type
 import { PALETTE } from "@databiosphere/findable-ui/lib/styles/common/constants/palette";
 import { ThemeProvider } from "@mui/material";
 import type { CellContext, Row } from "@tanstack/react-table";
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 
 // MarkdownCell loads ESM-only markdown packages that Jest can't require; the location name it renders isn't under test.
 jest.mock(
@@ -124,5 +124,25 @@ describe("FieldCell", () => {
     expect(chip).toHaveTextContent(`Required (2): ${title}: Adipose, Gut`);
     fireEvent.mouseOver(label);
     expect(await screen.findByRole("tooltip")).toHaveTextContent(title);
+  });
+
+  it("shows the tooltip's BioNetworks in smoke dark", async () => {
+    renderFieldCell(REQUIREMENT_LABEL.REQUIRED, TWO_BIO_NETWORKS);
+    fireEvent.mouseOver(screen.getByText("Required (2)"));
+    const tooltip = await screen.findByRole("tooltip");
+    expect(within(tooltip).getByText("Adipose, Gut")).toHaveStyle({
+      color: PALETTE.SMOKE_DARK,
+    });
+  });
+
+  it("wraps the location name and the status chip in a top-aligned row", () => {
+    renderFieldCell(REQUIREMENT_LABEL.RECOMMENDED);
+    expect(
+      screen.getByText("Recommended").closest(".MuiStack-root")
+    ).toHaveStyle({
+      alignItems: "flex-start",
+      flexDirection: "row",
+      flexWrap: "wrap",
+    });
   });
 });

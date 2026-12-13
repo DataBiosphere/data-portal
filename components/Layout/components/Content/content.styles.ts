@@ -85,7 +85,7 @@ const muiAlert = ({ theme }: ThemeProps) => css`
 `;
 
 const muiButtonContainedPrimary = css`
-  .MuiButton-containedPrimary {
+  .MuiButton-contained.MuiButton-colorPrimary {
     display: flex;
     margin: 16px 0;
     width: fit-content;

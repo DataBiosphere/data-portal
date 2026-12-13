@@ -4,15 +4,6 @@ import {
 } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import { STATUS_CHIP_PROPS } from "@databiosphere/findable-ui/lib/contracts/cc/StatusChip/constants";
 import type { StatusChipColor } from "@databiosphere/findable-ui/lib/contracts/cc/StatusChip/types";
-import type { StackProps } from "@mui/material";
-
-export const STACK_PROPS: StackProps = {
-  alignItems: "flex-start",
-  direction: "row",
-  flexWrap: "wrap",
-  spacing: 2,
-  useFlexGap: true,
-};
 
 export const REQUIREMENT_LABEL_COLOR: Record<
   RequirementLabel,

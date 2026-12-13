@@ -1,7 +1,7 @@
-import { Stack as DXStack } from "@databiosphere/findable-ui/lib/components/common/Stack/stack";
 import styled from "@emotion/styled";
+import { Stack as MStack } from "@mui/material";
 
-export const Stack = styled(DXStack)`
+export const Stack = styled(MStack)`
   align-items: center;
   flex-direction: row;
   gap: 8px;

@@ -2,6 +2,7 @@ import { getPartialCellContext } from "@/components/DataDictionary/components/Ta
 import { COLUMN_IDENTIFIERS } from "@/viewModelBuilders/dataDictionaryMapper/columnIds";
 import { Attribute } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import { LinkCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/LinkCell/linkCell";
+import { STACK_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/stack";
 import { TYPOGRAPHY_PROPS as MUI_TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
 import { Collapse, Typography } from "@mui/material";
 import { CellContext } from "@tanstack/react-table";
@@ -61,7 +62,7 @@ export const DetailCell = ({
         {row.original.example && (
           <div>
             <Typography {...TYPOGRAPHY_PROPS}>Example</Typography>
-            <StyledStack direction="row">
+            <StyledStack direction={STACK_PROPS.DIRECTION.ROW}>
               {buildExample(row.original).map((example, i) => (
                 <StyledPaper key={i} elevation={0}>
                   {example}

@@ -1,8 +1,9 @@
-import { Grid as DXGrid } from "@databiosphere/findable-ui/lib/components/common/Grid/grid";
 import styled from "@emotion/styled";
+import { Box } from "@mui/material";
 
-export const Grid = styled(DXGrid)`
+export const Grid = styled(Box)`
   align-items: center;
+  display: grid;
   gap: 8px;
   grid-template-columns: auto 1fr;
 
