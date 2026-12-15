@@ -352,7 +352,7 @@
           "rationale": "Possible source of batch effect and confounder for some biological analysis",
           "required": true,
           "title": "Gene Annotation Version",
-          "values": "http://www.ensembl.org/info/website/archives/index.html) or NCBI/RefSeq"
+          "values": "http://www.ensembl.org/info/website/archives/index.html or NCBI/RefSeq"
         },
         {
           "annotations": {

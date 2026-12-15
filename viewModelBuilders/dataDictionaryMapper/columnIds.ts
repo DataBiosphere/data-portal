@@ -3,7 +3,6 @@ export const COLUMN_IDENTIFIERS = {
   BIO_NETWORK: "bioNetwork",
   CLASS_KEY: "classKey",
   DESCRIPTION: "description",
-  DETAILS: "details",
   FIELD: "field",
   LOCATION_NAME: "locationName",
   NAME: "name",
