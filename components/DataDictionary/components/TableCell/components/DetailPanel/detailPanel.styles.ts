@@ -160,6 +160,8 @@ export const StyledPaper = styled(Paper)`
   box-shadow: 0 0 0 1px ${PALETTE.SMOKE_MAIN};
   font: ${FONT.BODY_400};
   font-family: "Roboto Mono", monospace;
+  /* Breaks a long unspaced example, such as a URL, inside its box rather than past the panel's edge. */
+  overflow-wrap: anywhere;
   padding: 8px 12px;
 `;
 
