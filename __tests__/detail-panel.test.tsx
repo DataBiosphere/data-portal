@@ -244,6 +244,17 @@ describe("DetailPanel", () => {
     expect(row.toggleExpanded).not.toHaveBeenCalled();
   });
 
+  it("stays open on a tap on its blank space", async () => {
+    const row = makeRow();
+    renderDetailPanel(row);
+    await waitForClickAwayListener();
+    const paper = document.querySelector(".MuiDrawer-paper");
+    if (!paper) throw new Error("The panel's paper is missing.");
+    fireEvent.touchStart(paper);
+    fireEvent.touchEnd(paper);
+    expect(row.toggleExpanded).not.toHaveBeenCalled();
+  });
+
   it("stays open on a click on the requirement chip's tooltip, which renders outside the panel", async () => {
     const row = makeRow({ required: REQUIREMENT_LABEL.REQUIRED });
     renderDetailPanel(row);

@@ -51,6 +51,9 @@ export const DetailPanelContent = ({
       // would count the first click outside after a click inside as inside.
       disableReactTree
       onClickAway={buildOnClickAway(row)}
+      // Listens to clicks only: the panel stops clicks, not touches, so a tap inside it would count as outside. A tap
+      // outside still closes the panel through the click the browser fires after it.
+      touchEvent={false}
     >
       <div>
         <StyledHeader>
