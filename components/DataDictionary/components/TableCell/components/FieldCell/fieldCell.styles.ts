@@ -8,7 +8,8 @@ export const StyledChevron = styled(KeyboardArrowRightRounded)`
   color: ${PALETTE.INK_LIGHT};
 
   /* Hidden below "sm", where findable-ui's phone rows add their own expand button, which also opens the panel. */
-  /* TODO: Show again once findable-ui's phone row button can open the panel with this chevron instead of its expand icon. */
+  /* TODO: Show again once findable-ui's phone row button can open the panel with this chevron instead of its expand icon
+     (https://github.com/DataBiosphere/findable-ui/issues/1442). */
   ${bpDownSm} {
     display: none;
   }
