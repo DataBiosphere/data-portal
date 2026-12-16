@@ -44,10 +44,12 @@ export function buildBioNetworks(row: Row<Attribute>): string {
 
 /**
  * Build example string array from the given attribute.
+ * Returns the attribute's examples list as is, else its example string split on ";".
  * @param attribute - Attribute.
  * @returns The example string array.
  */
 export function buildExample(attribute: Attribute): string[] {
+  if (attribute.examples) return attribute.examples;
   if (!attribute.example) return [];
   return attribute.example.split(";").map((value) => value.trim());
 }

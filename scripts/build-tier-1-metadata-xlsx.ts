@@ -1,6 +1,6 @@
 import { BIO_NETWORK_COUNT } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/constants";
+import { buildExample } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/utils";
 import { ROUTES } from "@/routes/constants";
-import tier1 from "@/site-config/data-portal/dev/dataDictionary/tier-1.json";
 import { buildRequired } from "@/viewModelBuilders/dataDictionaryMapper/accessorFn";
 import { TIER_1_DOWNLOAD } from "@/viewModelBuilders/dataDictionaryMapper/constants";
 import { buildDataDictionary } from "@/viewModelBuilders/dataDictionaryMapper/dataDictionaryMapper";
@@ -8,6 +8,7 @@ import type { Attribute } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import { REQUIREMENT_LABEL } from "@/viewModelBuilders/dataDictionaryMapper/types";
 import type { DataDictionary } from "@databiosphere/findable-ui/lib/common/entities";
 import { mkdirSync } from "fs";
+import tier1 from "hca-metadata-schema/tier_1_data_dictionary.json";
 import { dirname } from "path";
 import remarkGfm from "remark-gfm";
 import remarkParse from "remark-parse";
@@ -37,7 +38,7 @@ const COLUMNS: Column<FieldRow>[] = [
   column("Categorical values", 40, ({ attribute }) =>
     toPlainText(attribute.name, attribute.values)
   ),
-  column("Examples", 30, ({ attribute }) => attribute.example),
+  column("Examples", 30, ({ attribute }) => buildExample(attribute).join("; ")),
   column("Required", 26, ({ attribute }) => formatRequired(attribute)),
   column("Encoded by", 16, ({ className }) => className),
   column("BioNetworks", 30, ({ attribute }) =>
