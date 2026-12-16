@@ -110,6 +110,8 @@ const customJestConfig = {
   // SWC rewrites `@/` in imports from tsconfig `paths`, but not the module
   // names passed to `jest.mock`, so Jest needs the alias too.
   moduleNameMapper: {
+    // Jest can't compile MDX; content pages stand in as an empty component.
+    "\\.mdx$": "<rootDir>/testing/mdxStub.tsx",
     "^@/(.*)$": "<rootDir>/$1",
   },
   setupFilesAfterEnv: ["<rootDir>/testing/setup.ts"],
