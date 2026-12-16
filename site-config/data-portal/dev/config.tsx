@@ -16,9 +16,9 @@ import { SELECTED_MATCH } from "@databiosphere/findable-ui/lib/components/Layout
 import { Logo } from "@databiosphere/findable-ui/lib/components/Layout/components/Header/components/Content/components/Logo/logo";
 import { ANCHOR_TARGET } from "@databiosphere/findable-ui/lib/components/Links/common/entities";
 import metadataTier1 from "hca-metadata-schema/tier_1_data_dictionary.json";
+import metadataTier2 from "hca-metadata-schema/tier_2_data_dictionary.json";
 import { buildMenuItems } from "./common/utils";
 import cellAnnotation from "./dataDictionary/cell-annotation.json";
-import metadataTier2 from "./dataDictionary/tier-2.json";
 import { floating } from "./layout/floating";
 import { FOLLOW_HCA, HELP, MORE_HELP, UPDATES } from "./layout/header";
 import { APIS } from "./navigation/apis";
