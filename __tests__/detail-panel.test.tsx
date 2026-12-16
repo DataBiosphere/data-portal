@@ -1,5 +1,8 @@
 import { DetailPanel } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/detailPanel";
-import { buildFieldUrl } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/utils";
+import {
+  buildExample,
+  buildFieldUrl,
+} from "@/components/DataDictionary/components/TableCell/components/DetailPanel/utils";
 import { mergeAppTheme } from "@/theme/theme";
 import { COLUMN_IDENTIFIERS } from "@/viewModelBuilders/dataDictionaryMapper/columnIds";
 import type { Attribute } from "@/viewModelBuilders/dataDictionaryMapper/types";
@@ -27,6 +30,7 @@ const THEME = mergeAppTheme();
 interface RowOptions {
   bioNetworks?: string[] | null;
   example?: string;
+  examples?: string[];
   isExpanded?: boolean;
   required?: string;
   values?: string;
@@ -35,6 +39,7 @@ interface RowOptions {
 function makeRow({
   bioNetworks = ["Adipose", "Gut"],
   example,
+  examples,
   isExpanded = true,
   required = REQUIREMENT_LABEL.RECOMMENDED,
   values,
@@ -52,6 +57,7 @@ function makeRow({
       annotations: bioNetworks ? { bioNetworks } : undefined,
       description: "",
       example,
+      examples,
       locationName: "uns.batch_condition",
       multivalued: true,
       name: ROW_ID,
@@ -162,6 +168,13 @@ describe("DetailPanel", () => {
     expect(screen.getByText("H_1").parentElement).toHaveStyle({
       flexDirection: "row",
     });
+  });
+
+  it("shows each item of the examples list as its own example, keeping an item that contains a semicolon whole", () => {
+    renderDetailPanel(makeRow({ examples: ["H_1; H_2", "H_3"] }));
+    expect(screen.getByText("Example")).toBeInTheDocument();
+    expect(screen.getByText("H_1; H_2")).toBeInTheDocument();
+    expect(screen.getByText("H_3")).toBeInTheDocument();
   });
 
   it("collapses the row when the close button is clicked", () => {
@@ -333,5 +346,24 @@ describe("buildFieldUrl", () => {
     expect(buildFieldUrl(ROW_ID)).toBe(
       `http://localhost/metadata/tier-1#${ROW_ID}`
     );
+  });
+});
+
+describe("buildExample", () => {
+  it("returns the examples list as is", () => {
+    expect(buildExample(makeRow({ examples: ["a; b", "c"] }).original)).toEqual(
+      ["a; b", "c"]
+    );
+  });
+
+  it("splits the example string on semicolons when there is no examples list", () => {
+    expect(buildExample(makeRow({ example: "a; b" }).original)).toEqual([
+      "a",
+      "b",
+    ]);
+  });
+
+  it("returns no examples for a field with neither", () => {
+    expect(buildExample(makeRow().original)).toEqual([]);
   });
 });

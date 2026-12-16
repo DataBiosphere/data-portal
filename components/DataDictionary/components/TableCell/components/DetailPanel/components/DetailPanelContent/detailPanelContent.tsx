@@ -45,6 +45,7 @@ export const DetailPanelContent = ({
   table,
 }: DetailPanelProps): JSX.Element => {
   const { original } = row;
+  const examples = buildExample(original);
   return (
     <ClickAwayListener
       // Decides by where the click landed, not by the React tree: the panel stops its clicks, so MUI's tree check
@@ -129,11 +130,11 @@ export const DetailPanelContent = ({
             />
           </StyledSection>
         )}
-        {original.example && (
+        {examples.length > 0 && (
           <StyledSection>
             <Typography {...SECTION_TITLE_PROPS}>Example</Typography>
             <StyledStack direction={STACK_PROPS.DIRECTION.ROW}>
-              {buildExample(original).map((example, i) => (
+              {examples.map((example, i) => (
                 <StyledPaper key={i} elevation={0}>
                   {example}
                 </StyledPaper>
