@@ -1,4 +1,4 @@
-import { BIO_NETWORK_COUNT } from "@/components/DataDictionary/components/TableCell/components/DetailCell/constants";
+import { BIO_NETWORK_COUNT } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/constants";
 import { ROUTES } from "@/routes/constants";
 import tier1 from "@/site-config/data-portal/dev/dataDictionary/tier-1.json";
 import { buildRequired } from "@/viewModelBuilders/dataDictionaryMapper/accessorFn";

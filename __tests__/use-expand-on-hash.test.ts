@@ -1,7 +1,7 @@
-import { useExpandOnHash } from "@/components/DataDictionary/components/TableCell/components/DetailCell/hooks/UseExpandOnHash/hook";
-import type { UseExpandOnHash } from "@/components/DataDictionary/components/TableCell/components/DetailCell/hooks/UseExpandOnHash/types";
+import { useExpandOnHash } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/hooks/UseExpandOnHash/hook";
+import type { UseExpandOnHash } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/hooks/UseExpandOnHash/types";
 import type { Attribute } from "@/viewModelBuilders/dataDictionaryMapper/types";
-import type { Row } from "@tanstack/react-table";
+import type { Row, Table } from "@tanstack/react-table";
 import { act, renderHook, RenderHookResult } from "@testing-library/react";
 import Router from "next/router";
 
@@ -12,6 +12,15 @@ function makeRow(): Row<Attribute> {
 }
 
 /**
+ * Makes a table whose `getRow` returns the given row, as the table returns the current row object for an id.
+ * @param row - Row.
+ * @returns Table.
+ */
+function makeTable(row: Row<Attribute>): Table<Attribute> {
+  return { getRow: () => row } as unknown as Table<Attribute>;
+}
+
+/**
  * Renders the hook and flushes the microtask in which it expands the row on mount.
  * @param row - Row.
  * @returns Render result.
@@ -19,7 +28,7 @@ function makeRow(): Row<Attribute> {
 async function renderAndFlush(
   row: Row<Attribute>
 ): Promise<RenderHookResult<UseExpandOnHash, unknown>> {
-  const rendered = renderHook(() => useExpandOnHash(row));
+  const rendered = renderHook(() => useExpandOnHash(row, makeTable(row)));
   await act(async () => {
     await Promise.resolve();
   });
@@ -82,18 +91,18 @@ describe("useExpandOnHash", () => {
     expect(row.toggleExpanded).not.toHaveBeenCalled();
   });
 
-  it("expands the row on Next.js's hashChangeStart event to its id", async () => {
+  it("expands the row on Next.js's hashChangeComplete event to its id", async () => {
     const row = makeRow();
     await renderAndFlush(row);
     expect(row.toggleExpanded).not.toHaveBeenCalled();
     act(() => {
-      Router.events.emit("hashChangeStart", "/metadata/tier-1#other_field", {
+      Router.events.emit("hashChangeComplete", "/metadata/tier-1#other_field", {
         shallow: false,
       });
     });
     expect(row.toggleExpanded).not.toHaveBeenCalled();
     act(() => {
-      Router.events.emit("hashChangeStart", `/metadata/tier-1#${ROW_ID}`, {
+      Router.events.emit("hashChangeComplete", `/metadata/tier-1#${ROW_ID}`, {
         shallow: false,
       });
     });
@@ -101,11 +110,40 @@ describe("useExpandOnHash", () => {
     expect(row.toggleExpanded).toHaveBeenCalledWith(true);
   });
 
-  it("stops listening to hashChangeStart on unmount", async () => {
+  it("does not expand the row on hashChangeStart, before the URL changes", async () => {
+    const row = makeRow();
+    await renderAndFlush(row);
+    act(() => {
+      Router.events.emit("hashChangeStart", `/metadata/tier-1#${ROW_ID}`, {
+        shallow: false,
+      });
+    });
+    expect(row.toggleExpanded).not.toHaveBeenCalled();
+  });
+
+  it("does not expand the row again when filtering rebuilds its row object", async () => {
+    window.history.replaceState(null, "", `/metadata/tier-1#${ROW_ID}`);
+    const row = makeRow();
+    const table = makeTable(row);
+    const { rerender } = renderHook(
+      ({ current }) => useExpandOnHash(current, table),
+      { initialProps: { current: row } }
+    );
+    await act(async () => {
+      await Promise.resolve();
+    });
+    rerender({ current: makeRow() });
+    await act(async () => {
+      await Promise.resolve();
+    });
+    expect(row.toggleExpanded).toHaveBeenCalledTimes(1);
+  });
+
+  it("stops listening to hashChangeComplete on unmount", async () => {
     const row = makeRow();
     const { unmount } = await renderAndFlush(row);
     unmount();
-    Router.events.emit("hashChangeStart", `/metadata/tier-1#${ROW_ID}`, {
+    Router.events.emit("hashChangeComplete", `/metadata/tier-1#${ROW_ID}`, {
       shallow: false,
     });
     expect(row.toggleExpanded).not.toHaveBeenCalled();
@@ -116,7 +154,7 @@ describe("useExpandOnHash", () => {
     const row = makeRow();
     jest.useFakeTimers();
     try {
-      const { result } = renderHook(() => useExpandOnHash(row));
+      const { result } = renderHook(() => useExpandOnHash(row, makeTable(row)));
       result.current.onExpanded();
       expect(element.scrollIntoView).toHaveBeenCalledTimes(1);
       expect(observe).toHaveBeenCalledWith(element);
@@ -132,7 +170,7 @@ describe("useExpandOnHash", () => {
     const { element, restore } = setUpRowElement("other_field");
     const row = makeRow();
     try {
-      const { result } = renderHook(() => useExpandOnHash(row));
+      const { result } = renderHook(() => useExpandOnHash(row, makeTable(row)));
       result.current.onExpanded();
       expect(element.scrollIntoView).not.toHaveBeenCalled();
       expect(window.ResizeObserver).not.toHaveBeenCalled();

@@ -1,6 +1,4 @@
-import { DetailCell } from "@/components/DataDictionary/components/TableCell/components/DetailCell/detailCell";
 import { FieldCell } from "@/components/DataDictionary/components/TableCell/components/FieldCell/fieldCell";
-import type { GridTrackSize } from "@databiosphere/findable-ui/lib/config/entities";
 import type { ColumnDef } from "@tanstack/react-table";
 import {
   buildAnnDataLocation,
@@ -46,16 +44,6 @@ const DESCRIPTION: ColumnDef<Attribute, unknown> = {
   id: COLUMN_IDENTIFIERS.DESCRIPTION,
 };
 
-const DETAILS: ColumnDef<Attribute, unknown> = {
-  accessorKey: "details",
-  cell: DetailCell,
-  enableColumnFilter: false,
-  enableGlobalFilter: false,
-  header: "Description",
-  id: COLUMN_IDENTIFIERS.DETAILS,
-  meta: { width: { max: "1fr", min: "396px" } },
-};
-
 const FIELD: ColumnDef<Attribute, unknown> = {
   accessorKey: "field",
   cell: FieldCell,
@@ -65,8 +53,7 @@ const FIELD: ColumnDef<Attribute, unknown> = {
   id: COLUMN_IDENTIFIERS.FIELD,
   meta: {
     columnPinned: true,
-    width:
-      "round(up, clamp(min(31.26%, 352px), 31.26%, 496px), 1px)" as GridTrackSize,
+    width: { max: "1fr", min: "0px" },
   },
 };
 
@@ -133,7 +120,6 @@ const VALUES: ColumnDef<Attribute, unknown> = {
 export const CELL_ANNOTATION_COLUMN_DEFS: ColumnDef<Attribute, unknown>[] = [
   CLASS_KEY,
   FIELD,
-  DETAILS,
   REQUIRED,
   { ...BIO_NETWORK, enableColumnFilter: false },
   ANN_DATA_LOCATION,
@@ -149,7 +135,6 @@ export const CELL_ANNOTATION_COLUMN_DEFS: ColumnDef<Attribute, unknown>[] = [
 export const TIER_1_COLUMN_DEFS: ColumnDef<Attribute, unknown>[] = [
   CLASS_KEY,
   FIELD,
-  DETAILS,
   REQUIRED,
   BIO_NETWORK,
   ANN_DATA_LOCATION,
@@ -168,7 +153,6 @@ export const TIER_1_COLUMN_DEFS: ColumnDef<Attribute, unknown>[] = [
 export const TIER_2_COLUMN_DEFS: ColumnDef<Attribute, unknown>[] = [
   CLASS_KEY,
   FIELD,
-  DETAILS,
   { ...REQUIRED, enableColumnFilter: false },
   BIO_NETWORK,
   {

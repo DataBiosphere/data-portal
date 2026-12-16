@@ -1,7 +1,8 @@
-import { BIO_NETWORK_COUNT } from "@/components/DataDictionary/components/TableCell/components/DetailCell/constants";
+import { BIO_NETWORK_COUNT } from "@/components/DataDictionary/components/TableCell/components/DetailPanel/constants";
 import { FieldCell } from "@/components/DataDictionary/components/TableCell/components/FieldCell/fieldCell";
 import { buildRequired } from "@/components/DataDictionary/components/TableCell/components/FieldCell/utils";
 import { mergeAppTheme } from "@/theme/theme";
+import { COLUMN_IDENTIFIERS } from "@/viewModelBuilders/dataDictionaryMapper/columnIds";
 import type {
   Attribute,
   RequirementLabel,
@@ -10,14 +11,20 @@ import { REQUIREMENT_LABEL } from "@/viewModelBuilders/dataDictionaryMapper/type
 import { PALETTE } from "@databiosphere/findable-ui/lib/styles/common/constants/palette";
 import { ThemeProvider } from "@mui/material";
 import type { CellContext, Row } from "@tanstack/react-table";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 
-// MarkdownCell loads ESM-only markdown packages that Jest can't require; the location name it renders isn't under test.
+// MarkdownCell loads ESM-only markdown packages that Jest can't require; the mock renders its value as plain text.
 jest.mock(
   "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/MarkdownCell/markdownCell",
-  () => ({ MarkdownCell: (): null => null })
+  () => ({
+    MarkdownCell: ({ getValue }: { getValue: () => string }): string =>
+      getValue(),
+  })
 );
+// The cell's detail panel subscribes to the router's hash events.
 jest.mock("next/router", () => ({
+  __esModule: true,
+  default: { events: { off: jest.fn(), on: jest.fn() } },
   useRouter: (): { query: object } => ({ query: {} }),
 }));
 
@@ -31,33 +38,47 @@ function makeRow(
 ): Row<Attribute> {
   return {
     columnFiltersMeta: {},
+    getCanExpand: () => true,
     getIsExpanded: () => false,
-    getValue: () => level,
+    getIsGrouped: () => false,
+    getValue: (columnId: string) =>
+      ({
+        [COLUMN_IDENTIFIERS.BIO_NETWORK]: bioNetworks ?? [],
+        [COLUMN_IDENTIFIERS.REQUIRED]: level,
+        [COLUMN_IDENTIFIERS.SOURCE]: "HCA",
+      })[columnId],
+    id: "donor_id",
     original: {
       annotations: bioNetworks ? { bioNetworks } : undefined,
-      description: "",
+      description: "Donor identifier.",
       locationName: "obs.donor_id",
       multivalued: false,
       name: "donor_id",
       range: "string",
       title: "Donor ID",
     },
+    toggleExpanded: jest.fn(),
   } as unknown as Row<Attribute>;
 }
 
 function renderFieldCell(
   level: RequirementLabel,
-  bioNetworks?: string[]
-): void {
+  bioNetworks?: string[],
+  onParentClick = jest.fn()
+): Row<Attribute> {
+  const row = makeRow(level, bioNetworks);
   const context = {
-    row: makeRow(level, bioNetworks),
-    table: { getState: () => ({}) },
+    row,
+    table: { getAllColumns: () => [], getState: () => ({}) },
   } as unknown as CellContext<Attribute, unknown>;
   render(
     <ThemeProvider theme={THEME}>
-      <FieldCell {...context} />
+      <div onClick={onParentClick}>
+        <FieldCell {...context} />
+      </div>
     </ThemeProvider>
   );
+  return row;
 }
 
 describe("buildRequired", () => {
@@ -112,37 +133,38 @@ describe("FieldCell", () => {
     });
   });
 
-  it("names the BioNetworks a partly required field applies to, and shows them in a tooltip on hover", async () => {
+  it("shows a partly required field's count with no tooltip", async () => {
     renderFieldCell(REQUIREMENT_LABEL.REQUIRED, TWO_BIO_NETWORKS);
-    const title = `Required for 2 of ${BIO_NETWORK_COUNT} BioNetworks`;
     const label = screen.getByText("Required (2)");
     const chip = label.closest(".MuiChip-root");
-    expect(chip).toHaveStyle({
-      backgroundColor: PALETTE.ALERT_LIGHT,
-      boxShadow: `0 0 0 2px ${PALETTE.COMMON_WHITE}`,
-    });
-    expect(chip).toHaveTextContent(`Required (2): ${title}: Adipose, Gut`);
+    expect(chip).toHaveStyle({ backgroundColor: PALETTE.ALERT_LIGHT });
+    expect(chip).toHaveTextContent(/^Required \(2\)$/);
+    expect(chip).not.toHaveAttribute("tabindex");
     fireEvent.mouseOver(label);
-    expect(await screen.findByRole("tooltip")).toHaveTextContent(title);
-  });
-
-  it("shows the tooltip's BioNetworks in smoke dark", async () => {
-    renderFieldCell(REQUIREMENT_LABEL.REQUIRED, TWO_BIO_NETWORKS);
-    fireEvent.mouseOver(screen.getByText("Required (2)"));
-    const tooltip = await screen.findByRole("tooltip");
-    expect(within(tooltip).getByText("Adipose, Gut")).toHaveStyle({
-      color: PALETTE.SMOKE_DARK,
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 200));
     });
+    expect(screen.queryByRole("tooltip")).not.toBeInTheDocument();
   });
 
-  it("wraps the location name and the status chip in a top-aligned row", () => {
+  it("shows the title, key, description and requirement, and not the type", () => {
     renderFieldCell(REQUIREMENT_LABEL.RECOMMENDED);
-    expect(
-      screen.getByText("Recommended").closest(".MuiStack-root")
-    ).toHaveStyle({
-      alignItems: "flex-start",
-      flexDirection: "row",
-      flexWrap: "wrap",
-    });
+    expect(screen.getByText("Donor ID")).toBeInTheDocument();
+    expect(screen.getByText("obs.donor_id")).toBeInTheDocument();
+    expect(screen.getByText("Donor identifier.")).toBeInTheDocument();
+    expect(screen.getByText("Recommended")).toBeInTheDocument();
+    expect(screen.queryByText("string")).not.toBeInTheDocument();
+  });
+
+  it("toggles the row on a click, and keeps the click from the row's own handler", () => {
+    const onParentClick = jest.fn();
+    const row = renderFieldCell(
+      REQUIREMENT_LABEL.RECOMMENDED,
+      undefined,
+      onParentClick
+    );
+    fireEvent.click(screen.getByText("Donor ID"));
+    expect(row.toggleExpanded).toHaveBeenCalledTimes(1);
+    expect(onParentClick).not.toHaveBeenCalled();
   });
 });
