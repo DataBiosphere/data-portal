@@ -36,7 +36,7 @@
     "@tanstack/react-virtual": "^3",
     "copy-to-clipboard": "^3",
     "gray-matter": "^4",
-    "hca-metadata-schema": "^0.5.1",
+    "hca-metadata-schema": "^0.5.2",
     "ky": "^1.10.0",
     "next": "^16.4.6",
     "next-mdx-remote": "^6",
