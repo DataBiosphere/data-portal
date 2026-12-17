@@ -34,7 +34,7 @@
     "@tanstack/react-query": "^5",
     "@tanstack/react-table": "^8",
     "@tanstack/react-virtual": "^3",
-    "copy-to-clipboard": "^3",
+    "copy-to-clipboard": "^4",
     "gray-matter": "^4",
     "hca-metadata-schema": "^0.5.1",
     "ky": "^1.10.0",
