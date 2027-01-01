@@ -93,7 +93,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
-    "write-excel-file": "^4.1.1"
+    "write-excel-file": "^4.1.23"
   },
   "engines": {
     "node": "^26.0.0"
